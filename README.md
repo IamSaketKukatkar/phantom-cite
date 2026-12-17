@@ -105,6 +105,8 @@ flowchart LR
 
 ## Quick start
 
+> Full step-by-step setup (Windows too, offline demo, connecting an optional LLM, troubleshooting) is in **[SETUP.md](SETUP.md)**.
+
 Requires Python 3.11+.
 
 ```bash

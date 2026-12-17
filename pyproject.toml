@@ -7,14 +7,13 @@ name = "phantom-cite"
 version = "1.0.0"
 description = "Catch fabricated references: extract a bibliography and verify every entry against Crossref and OpenAlex."
 readme = "README.md"
-license = { text = "MIT" }
+license = "MIT"
 requires-python = ">=3.11"
-authors = [{ name = "Phantom Cite contributors" }]
+authors = [{ name = "Saket Kukatkar" }]
 keywords = ["citations", "hallucination", "crossref", "openalex", "llm-evaluation", "bibliography"]
 classifiers = [
   "Programming Language :: Python :: 3",
   "Framework :: FastAPI",
-  "License :: OSI Approved :: MIT License",
   "Topic :: Scientific/Engineering",
 ]
 dependencies = [
