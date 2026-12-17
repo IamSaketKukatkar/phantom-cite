@@ -1,0 +1,3310 @@
+{
+ "https://api.crossref.org/works/10.1038/nature14539": {
+  "status": 200,
+  "data": {
+   "DOI": "10.1038/nature14539",
+   "title": "Deep learning",
+   "author": [
+    {
+     "given": "Yann",
+     "family": "LeCun"
+    },
+    {
+     "given": "Yoshua",
+     "family": "Bengio"
+    },
+    {
+     "given": "Geoffrey",
+     "family": "Hinton"
+    }
+   ],
+   "year": 2015,
+   "venue": "Nature",
+   "type": "journal-article",
+   "URL": "https://doi.org/10.1038/nature14539",
+   "citations": 80529
+  }
+ },
+ "https://api.crossref.org/works/10.1109/CVPR.2016.90": {
+  "status": 200,
+  "data": {
+   "DOI": "10.1109/cvpr.2016.90",
+   "title": "Deep Residual Learning for Image Recognition",
+   "author": [
+    {
+     "given": "Kaiming",
+     "family": "He"
+    },
+    {
+     "given": "Xiangyu",
+     "family": "Zhang"
+    },
+    {
+     "given": "Shaoqing",
+     "family": "Ren"
+    },
+    {
+     "given": "Jian",
+     "family": "Sun"
+    }
+   ],
+   "year": 2016,
+   "venue": "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+   "type": "proceedings-article",
+   "URL": "https://doi.org/10.1109/cvpr.2016.90",
+   "citations": 183973
+  }
+ },
+ "https://api.crossref.org/works/10.18653/v1/2022.acl-long.229": {
+  "status": 200,
+  "data": {
+   "DOI": "10.18653/v1/2022.acl-long.229",
+   "title": "TruthfulQA: Measuring How Models Mimic Human Falsehoods",
+   "author": [
+    {
+     "given": "Stephanie",
+     "family": "Lin"
+    },
+    {
+     "given": "Jacob",
+     "family": "Hilton"
+    },
+    {
+     "given": "Owain",
+     "family": "Evans"
+    }
+   ],
+   "year": 2022,
+   "venue": "Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+   "type": "proceedings-article",
+   "URL": "https://doi.org/10.18653/v1/2022.acl-long.229",
+   "citations": 849
+  }
+ },
+ "https://api.crossref.org/works/10.18653/v1/N19-1423": {
+  "status": 200,
+  "data": {
+   "DOI": "10.18653/v1/n19-1423",
+   "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+   "author": [
+    {
+     "given": "Jacob",
+     "family": "Devlin"
+    },
+    {
+     "given": "Ming-Wei",
+     "family": "Chang"
+    },
+    {
+     "given": "Kenton",
+     "family": "Lee"
+    },
+    {
+     "given": "Kristina",
+     "family": "Toutanova"
+    }
+   ],
+   "year": 2019,
+   "venue": "Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long and Short Papers)",
+   "type": "proceedings-article",
+   "URL": "https://doi.org/10.18653/v1/n19-1423",
+   "citations": 13109
+  }
+ },
+ "https://api.crossref.org/works?query.bibliographic=Adam%3A+A+method+for+stochastic+optimization+Kingma+2015&rows=5&select=DOI%2Ctitle%2Cauthor%2Cissued%2Ccontainer-title%2Ctype%2CURL%2Cis-referenced-by-count%2Cevent": {
+  "status": 200,
+  "data": [
+   {
+    "DOI": "10.1007/978-3-319-18138-7_2",
+    "title": "Open-Loop Control: The Stochastic Gradient Method",
+    "author": [
+     {
+      "given": "Pierre",
+      "family": "Carpentier"
+     },
+     {
+      "given": "Jean-Philippe",
+      "family": "Chancelier"
+     },
+     {
+      "given": "Guy",
+      "family": "Cohen"
+     },
+     {
+      "given": "Michel",
+      "family": "De Lara"
+     }
+    ],
+    "year": 2015,
+    "venue": "Probability Theory and Stochastic Modelling",
+    "type": "book-chapter",
+    "URL": "https://doi.org/10.1007/978-3-319-18138-7_2",
+    "citations": 0
+   },
+   {
+    "DOI": "10.1007/978-3-662-46214-0_1",
+    "title": "Stochastic Optimization Methods",
+    "author": [
+     {
+      "given": "Kurt",
+      "family": "Marti"
+     }
+    ],
+    "year": 2015,
+    "venue": "Stochastic Optimization Methods",
+    "type": "book-chapter",
+    "URL": "https://doi.org/10.1007/978-3-662-46214-0_1",
+    "citations": 76
+   },
+   {
+    "DOI": "10.1007/s10589-015-9751-7",
+    "title": "Scenario generation for stochastic optimization problems via the sparse grid method",
+    "author": [
+     {
+      "given": "Michael",
+      "family": "Chen"
+     },
+     {
+      "given": "Sanjay",
+      "family": "Mehrotra"
+     },
+     {
+      "given": "Dávid",
+      "family": "Papp"
+     }
+    ],
+    "year": 2015,
+    "venue": "Computational Optimization and Applications",
+    "type": "journal-article",
+    "URL": "https://doi.org/10.1007/s10589-015-9751-7",
+    "citations": 17
+   },
+   {
+    "DOI": "10.1007/978-3-662-46214-0_7",
+    "title": "Stochastic Structural Optimization with Quadratic Loss Functions",
+    "author": [
+     {
+      "given": "Kurt",
+      "family": "Marti"
+     }
+    ],
+    "year": 2015,
+    "venue": "Stochastic Optimization Methods",
+    "type": "book-chapter",
+    "URL": "https://doi.org/10.1007/978-3-662-46214-0_7",
+    "citations": 0
+   },
+   {
+    "DOI": "10.1016/j.econlet.2015.07.033",
+    "title": "Multidimensional endogenous gridpoint method: Solving triangular dynamic stochastic optimization problems without root-finding operations",
+    "author": [
+     {
+      "given": "Fedor",
+      "family": "Iskhakov"
+     }
+    ],
+    "year": 2015,
+    "venue": "Economics Letters",
+    "type": "journal-article",
+    "URL": "https://doi.org/10.1016/j.econlet.2015.07.033",
+    "citations": 15
+   }
+  ]
+ },
+ "https://api.crossref.org/works?query.bibliographic=Attention+is+all+you+need+Vaswani+2017&rows=5&select=DOI%2Ctitle%2Cauthor%2Cissued%2Ccontainer-title%2Ctype%2CURL%2Cis-referenced-by-count%2Cevent": {
+  "status": 200,
+  "data": [
+   {
+    "DOI": "10.65215/r5bs2d54",
+    "title": "Attention Is All You Need",
+    "author": [
+     {
+      "given": "Ashish",
+      "family": "Vaswani"
+     },
+     {
+      "given": "Noam",
+      "family": "Shazeer"
+     },
+     {
+      "given": "Niki",
+      "family": "Parmar"
+     },
+     {
+      "given": "Jakob",
+      "family": "Uszkoreit"
+     },
+     {
+      "given": "Llion",
+      "family": "Jones"
+     },
+     {
+      "given": "Aidan",
+      "family": "N.Gomez"
+     },
+     {
+      "given": "Lukasz",
+      "family": "Kaiser"
+     },
+     {
+      "given": "Illia",
+      "family": "Polosukhin"
+     }
+    ],
+    "year": 2025,
+    "venue": null,
+    "type": "posted-content",
+    "URL": "https://doi.org/10.65215/r5bs2d54",
+    "citations": 33
+   },
+   {
+    "DOI": "10.65215/ysbyhc05",
+    "title": "Attention Is All You Need",
+    "author": [
+     {
+      "given": "Ashish",
+      "family": "Vaswani"
+     },
+     {
+      "given": "Noam",
+      "family": "Shazeer"
+     },
+     {
+      "given": "Niki",
+      "family": "Parmar"
+     },
+     {
+      "given": "Jakob",
+      "family": "Uszkoreit"
+     },
+     {
+      "given": "Llion",
+      "family": "Jones"
+     },
+     {
+      "given": "Aidan",
+      "family": "N.Gomez"
+     },
+     {
+      "given": "Lukasz",
+      "family": "Kaiser"
+     },
+     {
+      "given": "Illia",
+      "family": "Polosukhin"
+     }
+    ],
+    "year": 2025,
+    "venue": null,
+    "type": "posted-content",
+    "URL": "https://doi.org/10.65215/ysbyhc05",
+    "citations": 30
+   },
+   {
+    "DOI": "10.65215/mdcm8z23",
+    "title": "Attention Is All You Need",
+    "author": [
+     {
+      "given": "Ashish",
+      "family": "Vaswani"
+     },
+     {
+      "given": "Noam",
+      "family": "Shazeer"
+     },
+     {
+      "given": "Niki",
+      "family": "Parmar"
+     },
+     {
+      "given": "Jakob",
+      "family": "Uszkoreit"
+     },
+     {
+      "given": "Llion",
+      "family": "Jones"
+     },
+     {
+      "given": "Aidan",
+      "family": "N.Gomez"
+     },
+     {
+      "given": "Lukasz",
+      "family": "Kaiser"
+     },
+     {
+      "given": "Illia",
+      "family": "Polosukhin"
+     }
+    ],
+    "year": 2025,
+    "venue": null,
+    "type": "posted-content",
+    "URL": "https://doi.org/10.65215/mdcm8z23",
+    "citations": 5
+   },
+   {
+    "DOI": "10.65215/nxvz2v36",
+    "title": "Attention Is All You Need",
+    "author": [
+     {
+      "given": "Ashish",
+      "family": "Vaswani"
+     },
+     {
+      "given": "Noam",
+      "family": "Shazeer"
+     },
+     {
+      "given": "Niki",
+      "family": "Parmar"
+     },
+     {
+      "given": "Jakob",
+      "family": "Uszkoreit"
+     },
+     {
+      "given": "Llion",
+      "family": "Jones"
+     },
+     {
+      "given": "Aidan",
+      "family": "N.Gomez"
+     },
+     {
+      "given": "Lukasz",
+      "family": "Kaiser"
+     },
+     {
+      "given": "Illia",
+      "family": "Polosukhin"
+     }
+    ],
+    "year": 2025,
+    "venue": null,
+    "type": "posted-content",
+    "URL": "https://doi.org/10.65215/nxvz2v36",
+    "citations": 17
+   },
+   {
+    "DOI": "10.65215/pc26a033",
+    "title": "Attention Is All You Need",
+    "author": [
+     {
+      "given": "Ashish",
+      "family": "Vaswani"
+     },
+     {
+      "given": "Noam",
+      "family": "Shazeer"
+     },
+     {
+      "given": "Niki",
+      "family": "Parmar"
+     },
+     {
+      "given": "Jakob",
+      "family": "Uszkoreit"
+     },
+     {
+      "given": "Llion",
+      "family": "Jones"
+     },
+     {
+      "given": "Aidan",
+      "family": "N.Gomez"
+     },
+     {
+      "given": "Lukasz",
+      "family": "Kaiser"
+     },
+     {
+      "given": "Illia",
+      "family": "Polosukhin"
+     }
+    ],
+    "year": 2025,
+    "venue": null,
+    "type": "posted-content",
+    "URL": "https://doi.org/10.65215/pc26a033",
+    "citations": 29
+   }
+  ]
+ },
+ "https://api.crossref.org/works?query.bibliographic=BERT%3A+Pre-training+of+deep+bidirectional+transformers+for+language+understanding+Devlin+2019&rows=5&select=DOI%2Ctitle%2Cauthor%2Cissued%2Ccontainer-title%2Ctype%2CURL%2Cis-referenced-by-count%2Cevent": {
+  "status": 200,
+  "data": [
+   {
+    "DOI": "10.18653/v1/n19-1423",
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+    "author": [
+     {
+      "given": "Jacob",
+      "family": "Devlin"
+     },
+     {
+      "given": "Ming-Wei",
+      "family": "Chang"
+     },
+     {
+      "given": "Kenton",
+      "family": "Lee"
+     },
+     {
+      "given": "Kristina",
+      "family": "Toutanova"
+     }
+    ],
+    "year": 2019,
+    "venue": "Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long and Short Papers)",
+    "type": "proceedings-article",
+    "URL": "https://doi.org/10.18653/v1/n19-1423",
+    "citations": 13109
+   },
+   {
+    "DOI": "10.1109/tim.2024.3374300/mm1",
+    "title": "Spectrum-BERT: Pre-training of Deep Bidirectional Transformers for Spectral Classification of Chinese Liquors_supp1-3374300.docx",
+    "author": [
+     {
+      "given": "Dongjie",
+      "family": "Zhu"
+     }
+    ],
+    "year": null,
+    "venue": null,
+    "type": "component",
+    "URL": "https://doi.org/10.1109/tim.2024.3374300/mm1",
+    "citations": 4
+   },
+   {
+    "DOI": "10.2196/preprints.40992",
+    "title": "Over-Sampling Effect in Pre-Training for Bidirectional Encoder Representations from Transformers (BERT) to Localize Medical BERT and Enhance Biomedical BERT (Preprint)",
+    "author": [
+     {
+      "given": "Shoya",
+      "family": "Wada"
+     },
+     {
+      "given": "Toshihiro",
+      "family": "Takeda"
+     },
+     {
+      "given": "Katsuki",
+      "family": "Okada"
+     },
+     {
+      "given": "Shirou",
+      "family": "Manabe"
+     },
+     {
+      "given": "Shozo",
+      "family": "Konishi"
+     },
+     {
+      "given": "Jun",
+      "family": "Kamohara"
+     },
+     {
+      "given": "Yasushi",
+      "family": "Matsumura"
+     }
+    ],
+    "year": 2022,
+    "venue": null,
+    "type": "posted-content",
+    "URL": "https://doi.org/10.2196/preprints.40992",
+    "citations": 2
+   },
+   {
+    "DOI": "10.18653/v1/2022.inlg-main.4",
+    "title": "Arabic Image Captioning using Pre-training of Deep Bidirectional Transformers",
+    "author": [
+     {
+      "given": "Jonathan",
+      "family": "Emami"
+     },
+     {
+      "given": "Pierre",
+      "family": "Nugues"
+     },
+     {
+      "given": "Ashraf",
+      "family": "Elnagar"
+     },
+     {
+      "given": "Imad",
+      "family": "Afyouni"
+     }
+    ],
+    "year": 2022,
+    "venue": "Proceedings of the 15th International Conference on Natural Language Generation",
+    "type": "proceedings-article",
+    "URL": "https://doi.org/10.18653/v1/2022.inlg-main.4",
+    "citations": 23
+   },
+   {
+    "DOI": "10.7717/peerj-cs.4080/fig-6",
+    "title": "Figure 6: Overview of the IndoBERT pre-training and fine-tuning architecture based on BERT (adapted from Devlin et al., 2019).",
+    "author": [],
+    "year": null,
+    "venue": null,
+    "type": "component",
+    "URL": "https://doi.org/10.7717/peerj-cs.4080/fig-6",
+    "citations": 0
+   }
+  ]
+ },
+ "https://api.crossref.org/works?query.bibliographic=Calibrated+reward+modeling+for+scalable+oversight+in+large+language+models+Nakamura+2021&rows=5&select=DOI%2Ctitle%2Cauthor%2Cissued%2Ccontainer-title%2Ctype%2CURL%2Cis-referenced-by-count%2Cevent": {
+  "status": 200,
+  "data": [
+   {
+    "DOI": "10.63090/ejair/3139.7336.0012",
+    "title": "Scalable Oversight for Advanced AI: Recursive Reward Modeling and Debate",
+    "author": [
+     {
+      "given": "Raji",
+      "family": "N"
+     }
+    ],
+    "year": 2026,
+    "venue": "Eduschool Journal of Artificial Intelligence Research (EJAIR)",
+    "type": "journal-article",
+    "URL": "https://doi.org/10.63090/ejair/3139.7336.0012",
+    "citations": 0
+   },
+   {
+    "DOI": "10.1109/aibdf67964.2025.11440733",
+    "title": "Improving Reasoning Accuracy in Large Language Models via Length-Calibrated Reward",
+    "author": [
+     {
+      "given": "Zhuorui",
+      "family": "Cui"
+     },
+     {
+      "given": "Ding",
+      "family": "Liu"
+     },
+     {
+      "given": "Shi-Ju",
+      "family": "Ran"
+     }
+    ],
+    "year": 2025,
+    "venue": "2025 5th International Symposium on Artificial Intelligence and Big Data (AIBDF)",
+    "type": "proceedings-article",
+    "URL": "https://doi.org/10.1109/aibdf67964.2025.11440733",
+    "citations": 0
+   },
+   {
+    "DOI": "10.2139/ssrn.7505498",
+    "title": "Large Language Models as Calibrated Measurement Instruments for Behavioral Parameters",
+    "author": [
+     {
+      "given": "Brandon",
+      "family": "Yee"
+     }
+    ],
+    "year": 2026,
+    "venue": null,
+    "type": "posted-content",
+    "URL": "https://doi.org/10.2139/ssrn.7505498",
+    "citations": 0
+   },
+   {
+    "DOI": "10.2139/ssrn.4658623",
+    "title": "Post-Deployment Regulatory Oversight for General-Purpose Large Language Models",
+    "author": [
+     {
+      "given": "Carson",
+      "family": "Ezell"
+     },
+     {
+      "given": "Abraham",
+      "family": "Loeb"
+     }
+    ],
+    "year": 2023,
+    "venue": null,
+    "type": "posted-content",
+    "URL": "https://doi.org/10.2139/ssrn.4658623",
+    "citations": 0
+   },
+   {
+    "DOI": "10.2139/ssrn.7311259",
+    "title": "Measuring Audit Oversight Activities with Large Language Models: Evidence from Japan",
+    "author": [
+     {
+      "given": "Kenichi",
+      "family": "Yazawa"
+     },
+     {
+      "given": "Kento",
+      "family": "Yamamoto"
+     }
+    ],
+    "year": 2026,
+    "venue": null,
+    "type": "posted-content",
+    "URL": "https://doi.org/10.2139/ssrn.7311259",
+    "citations": 0
+   }
+  ]
+ },
+ "https://api.crossref.org/works?query.bibliographic=Deep+learning+LeCun+2016&rows=5&select=DOI%2Ctitle%2Cauthor%2Cissued%2Ccontainer-title%2Ctype%2CURL%2Cis-referenced-by-count%2Cevent": {
+  "status": 200,
+  "data": [
+   {
+    "DOI": "10.1109/hotchips.2015.7477328",
+    "title": "Deep learning &amp; convolutional networks",
+    "author": [
+     {
+      "given": "Yann",
+      "family": "LeCun"
+     }
+    ],
+    "year": 2015,
+    "venue": "2015 IEEE Hot Chips 27 Symposium (HCS)",
+    "type": "proceedings-article",
+    "URL": "https://doi.org/10.1109/hotchips.2015.7477328",
+    "citations": 51
+   },
+   {
+    "DOI": "10.1109/isscc.2019.8662396",
+    "title": "1.1 Deep Learning Hardware: Past, Present, and Future",
+    "author": [
+     {
+      "given": "Yann",
+      "family": "LeCun"
+     }
+    ],
+    "year": 2019,
+    "venue": "2019 IEEE International Solid- State Circuits Conference - (ISSCC)",
+    "type": "proceedings-article",
+    "URL": "https://doi.org/10.1109/isscc.2019.8662396",
+    "citations": 133
+   },
+   {
+    "DOI": "10.1038/nature14539",
+    "title": "Deep learning",
+    "author": [
+     {
+      "given": "Yann",
+      "family": "LeCun"
+     },
+     {
+      "given": "Yoshua",
+      "family": "Bengio"
+     },
+     {
+      "given": "Geoffrey",
+      "family": "Hinton"
+     }
+    ],
+    "year": 2015,
+    "venue": "Nature",
+    "type": "journal-article",
+    "URL": "https://doi.org/10.1038/nature14539",
+    "citations": 80529
+   },
+   {
+    "DOI": "10.1162/daed.a.972",
+    "title": "Learning Abstractions: A Conversation with Yann LeCun",
+    "author": [
+     {
+      "given": "Yann",
+      "family": "LeCun"
+     },
+     {
+      "given": "James",
+      "family": "Manyika"
+     }
+    ],
+    "year": 2026,
+    "venue": "Daedalus",
+    "type": "journal-article",
+    "URL": "https://doi.org/10.1162/daed.a.972",
+    "citations": 0
+   },
+   {
+    "DOI": "10.1080/08956308.2018.1516928",
+    "title": "The Power and Limits of Deep Learning",
+    "author": [
+     {
+      "given": "Yann",
+      "family": "LeCun"
+     }
+    ],
+    "year": 2018,
+    "venue": "Research-Technology Management",
+    "type": "journal-article",
+    "URL": "https://doi.org/10.1080/08956308.2018.1516928",
+    "citations": 36
+   }
+  ]
+ },
+ "https://api.crossref.org/works?query.bibliographic=Deep+reinforcement+learning+from+human+preferences+Christiano+2017&rows=5&select=DOI%2Ctitle%2Cauthor%2Cissued%2Ccontainer-title%2Ctype%2CURL%2Cis-referenced-by-count%2Cevent": {
+  "status": 200,
+  "data": [
+   {
+    "DOI": "10.1016/j.oceaneng.2024.120036",
+    "title": "Deep reinforcement learning from human preferences for ROV path tracking",
+    "author": [
+     {
+      "given": "Shilong",
+      "family": "Niu"
+     },
+     {
+      "given": "Xingwei",
+      "family": "Pan"
+     },
+     {
+      "given": "Jun",
+      "family": "Wang"
+     },
+     {
+      "given": "Guangliang",
+      "family": "Li"
+     }
+    ],
+    "year": 2025,
+    "venue": "Ocean Engineering",
+    "type": "journal-article",
+    "URL": "https://doi.org/10.1016/j.oceaneng.2024.120036",
+    "citations": 19
+   },
+   {
+    "DOI": "10.1109/icctac68277.2026.11524568",
+    "title": "Deep reinforcement learning for human preferences with AI Governance: Comprehensive Review",
+    "author": [
+     {
+      "given": "Anil",
+      "family": "Chaudhary"
+     },
+     {
+      "given": "Shivi",
+      "family": "Sharma"
+     }
+    ],
+    "year": 2026,
+    "venue": "2026 International Conference on Current Trends in Advanced Computing (ICCTAC)",
+    "type": "proceedings-article",
+    "URL": "https://doi.org/10.1109/icctac68277.2026.11524568",
+    "citations": 0
+   },
+   {
+    "DOI": "10.22215/etd/2025-16786",
+    "title": "Adaptive Control in Robotics via Deep Reinforcement Learning: From Autonomous Task Management to Zero-Shot Human Assistance",
+    "author": [
+     {
+      "given": "Masoud",
+      "family": "Karimi"
+     }
+    ],
+    "year": null,
+    "venue": null,
+    "type": "dissertation",
+    "URL": "https://doi.org/10.22215/etd/2025-16786",
+    "citations": 0
+   },
+   {
+    "DOI": "10.1109/icecct.2017.8117866",
+    "title": "Deep reinforcement learning for SPORADIC rewards with HUMAN experience",
+    "author": [
+     {
+      "given": "Harshit",
+      "family": "Sinha"
+     }
+    ],
+    "year": 2017,
+    "venue": "2017 Second International Conference on Electrical, Computer and Communication Technologies (ICECCT)",
+    "type": "proceedings-article",
+    "URL": "https://doi.org/10.1109/icecct.2017.8117866",
+    "citations": 0
+   },
+   {
+    "DOI": "10.36227/techrxiv.175382817.74693578/v1",
+    "title": "Fairness-Aware Offline Reinforcement Learning with Human Feedback (Fair-RLHF): Mitigating Bias in Human Preferences",
+    "author": [
+     {
+      "given": "Sheryl",
+      "family": "Mathew"
+     },
+     {
+      "given": "N",
+      "family": "Harshit"
+     },
+     {
+      "given": "Nagaraju",
+      "family": "Devarakonda"
+     }
+    ],
+    "year": 2025,
+    "venue": null,
+    "type": "posted-content",
+    "URL": "https://doi.org/10.36227/techrxiv.175382817.74693578/v1",
+    "citations": 0
+   }
+  ]
+ },
+ "https://api.crossref.org/works?query.bibliographic=Deep+residual+learning+for+image+recognition+He+2016&rows=5&select=DOI%2Ctitle%2Cauthor%2Cissued%2Ccontainer-title%2Ctype%2CURL%2Cis-referenced-by-count%2Cevent": {
+  "status": 200,
+  "data": [
+   {
+    "DOI": "10.1109/cvpr.2016.90",
+    "title": "Deep Residual Learning for Image Recognition",
+    "author": [
+     {
+      "given": "Kaiming",
+      "family": "He"
+     },
+     {
+      "given": "Xiangyu",
+      "family": "Zhang"
+     },
+     {
+      "given": "Shaoqing",
+      "family": "Ren"
+     },
+     {
+      "given": "Jian",
+      "family": "Sun"
+     }
+    ],
+    "year": 2016,
+    "venue": "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+    "type": "proceedings-article",
+    "URL": "https://doi.org/10.1109/cvpr.2016.90",
+    "citations": 183973
+   },
+   {
+    "DOI": "10.22541/au.170666177.72403547/v1",
+    "title": "Multiple butterflies recognition based on deep residual learning and image analyze",
+    "author": [
+     {
+      "given": "Tianyu",
+      "family": "Xi"
+     },
+     {
+      "given": "Jiangning",
+      "family": "Wang"
+     },
+     {
+      "given": "Yan",
+      "family": "Han"
+     },
+     {
+      "given": "Congtian",
+      "family": "Lin"
+     },
+     {
+      "given": "Liqiang",
+      "family": "Ji"
+     }
+    ],
+    "year": 2024,
+    "venue": null,
+    "type": "posted-content",
+    "URL": "https://doi.org/10.22541/au.170666177.72403547/v1",
+    "citations": 1
+   },
+   {
+    "DOI": "10.3390/app12188972",
+    "title": "Deep Residual Learning for Image Recognition: A Survey",
+    "author": [
+     {
+      "given": "Muhammad",
+      "family": "Shafiq"
+     },
+     {
+      "given": "Zhaoquan",
+      "family": "Gu"
+     }
+    ],
+    "year": 2022,
+    "venue": "Applied Sciences",
+    "type": "journal-article",
+    "URL": "https://doi.org/10.3390/app12188972",
+    "citations": 1084
+   },
+   {
+    "DOI": "10.5220/0011270400003277",
+    "title": "RRConvNet: Recursive-residual Network for Real-life Character Image Recognition",
+    "author": [
+     {
+      "given": "Tadele",
+      "family": "Mengiste"
+     },
+     {
+      "given": "Birhanu",
+      "family": "Belay"
+     },
+     {
+      "given": "Bezawork",
+      "family": "Tilahun"
+     },
+     {
+      "given": "Tsiyon",
+      "family": "Worku"
+     },
+     {
+      "given": "Tesfa",
+      "family": "Tegegne"
+     }
+    ],
+    "year": 2022,
+    "venue": "Proceedings of the 3rd International Conference on Deep Learning Theory and Applications",
+    "type": "proceedings-article",
+    "URL": "https://doi.org/10.5220/0011270400003277",
+    "citations": 0
+   },
+   {
+    "DOI": "10.1109/cvidl58838.2023.10167244",
+    "title": "EEG-based Drowsiness and Alertness Recognition Using Feature Fusion and Deep Residual Networks",
+    "author": [
+     {
+      "given": "Wei",
+      "family": "Lu"
+     },
+     {
+      "given": "Wenjian",
+      "family": "Liu"
+     }
+    ],
+    "year": 2023,
+    "venue": "2023 4th International Conference on Computer Vision, Image and Deep Learning (CVIDL)",
+    "type": "proceedings-article",
+    "URL": "https://doi.org/10.1109/cvidl58838.2023.10167244",
+    "citations": 1
+   }
+  ]
+ },
+ "https://api.crossref.org/works?query.bibliographic=Dropout%3A+A+simple+way+to+prevent+neural+networks+from+overfitting+Srivastava+2012&rows=5&select=DOI%2Ctitle%2Cauthor%2Cissued%2Ccontainer-title%2Ctype%2CURL%2Cis-referenced-by-count%2Cevent": {
+  "status": 200,
+  "data": [
+   {
+    "DOI": "10.9734/ajrcos/2025/v18i2569",
+    "title": "Dropout: An Effective Approach to Prevent Neural Networks from Overfitting",
+    "author": [
+     {
+      "given": "Shahwan Younis",
+      "family": "Ali"
+     },
+     {
+      "given": "Hajar",
+      "family": "Maseeh"
+     }
+    ],
+    "year": 2025,
+    "venue": "Asian Journal of Research in Computer Science",
+    "type": "journal-article",
+    "URL": "https://doi.org/10.9734/ajrcos/2025/v18i2569",
+    "citations": 20
+   },
+   {
+    "DOI": "10.1109/icot51877.2020.9468799",
+    "title": "Weight Dropout for Preventing Neural Networks from Overfitting",
+    "author": [
+     {
+      "given": "Karshiev",
+      "family": "Sanjar"
+     },
+     {
+      "given": "Abdul",
+      "family": "Rehman"
+     },
+     {
+      "given": "Anand",
+      "family": "Paul"
+     },
+     {
+      "given": "Kim",
+      "family": "JeongHong"
+     }
+    ],
+    "year": 2020,
+    "venue": "2020 8th International Conference on Orange Technology (ICOT)",
+    "type": "proceedings-article",
+    "URL": "https://doi.org/10.1109/icot51877.2020.9468799",
+    "citations": 22
+   },
+   {
+    "DOI": "10.1109/cisp.2015.7407967",
+    "title": "Stacked denoising autoencoder and dropout together to prevent overfitting in deep neural network",
+    "author": [
+     {
+      "given": "Jianglin",
+      "family": "Liang"
+     },
+     {
+      "given": "Ruifang",
+      "family": "Liu"
+     }
+    ],
+    "year": 2015,
+    "venue": "2015 8th International Congress on Image and Signal Processing (CISP)",
+    "type": "proceedings-article",
+    "URL": "https://doi.org/10.1109/cisp.2015.7407967",
+    "citations": 83
+   },
+   {
+    "DOI": "10.1109/iwcmc.2019.8766500",
+    "title": "A Vibrating Mechanism to Prevent Neural Networks from Overfitting",
+    "author": [
+     {
+      "given": "Jian",
+      "family": "Xiong"
+     },
+     {
+      "given": "Kai",
+      "family": "Zhang"
+     },
+     {
+      "given": "Hao",
+      "family": "Zhang"
+     }
+    ],
+    "year": 2019,
+    "venue": "2019 15th International Wireless Communications &amp; Mobile Computing Conference (IWCMC)",
+    "type": "proceedings-article",
+    "URL": "https://doi.org/10.1109/iwcmc.2019.8766500",
+    "citations": 27
+   },
+   {
+    "DOI": "10.1109/icwt62080.2024.10674725",
+    "title": "Overfitting Defeat with Dropout for Image Classification in Convolutional Neural Networks",
+    "author": [
+     {
+      "given": "Kukuh",
+      "family": "Nugroho"
+     },
+     {
+      "given": "",
+      "family": "Hendrawan"
+     },
+     {
+      "given": "",
+      "family": "Iskandar"
+     }
+    ],
+    "year": 2024,
+    "venue": "2024 10th International Conference on Wireless and Telematics (ICWT)",
+    "type": "proceedings-article",
+    "URL": "https://doi.org/10.1109/icwt62080.2024.10674725",
+    "citations": 3
+   }
+  ]
+ },
+ "https://api.crossref.org/works?query.bibliographic=Emergent+self-verification+in+sparse+mixture-of-experts+language+models+Whitmore+2022&rows=5&select=DOI%2Ctitle%2Cauthor%2Cissued%2Ccontainer-title%2Ctype%2CURL%2Cis-referenced-by-count%2Cevent": {
+  "status": 200,
+  "data": [
+   {
+    "DOI": "10.1016/j.procs.2026.01.105",
+    "title": "Sparse Mixture-of-Experts Transformers for Efficient Scaling of Large Language Models",
+    "author": [
+     {
+      "given": "Taher M.",
+      "family": "Ghazal"
+     }
+    ],
+    "year": 2026,
+    "venue": "Procedia Computer Science",
+    "type": "journal-article",
+    "URL": "https://doi.org/10.1016/j.procs.2026.01.105",
+    "citations": 1
+   },
+   {
+    "DOI": "10.7717/peerj-cs.3607",
+    "title": "Augmenting large language models for financial sentiment analysis: a heuristic sparse mixture-of-experts framework",
+    "author": [
+     {
+      "given": "Dayu",
+      "family": "Li"
+     },
+     {
+      "given": "Yang",
+      "family": "Li"
+     },
+     {
+      "given": "Xin",
+      "family": "Chen"
+     },
+     {
+      "given": "Wenyue",
+      "family": "Zhang"
+     }
+    ],
+    "year": 2026,
+    "venue": "PeerJ Computer Science",
+    "type": "journal-article",
+    "URL": "https://doi.org/10.7717/peerj-cs.3607",
+    "citations": 1
+   },
+   {
+    "DOI": "10.18653/v1/2023.findings-emnlp.758",
+    "title": "Scaling Vision-Language Models with Sparse Mixture of Experts",
+    "author": [
+     {
+      "given": "Sheng",
+      "family": "Shen"
+     },
+     {
+      "given": "Zhewei",
+      "family": "Yao"
+     },
+     {
+      "given": "Chunyuan",
+      "family": "Li"
+     },
+     {
+      "given": "Trevor",
+      "family": "Darrell"
+     },
+     {
+      "given": "Kurt",
+      "family": "Keutzer"
+     },
+     {
+      "given": "Yuxiong",
+      "family": "He"
+     }
+    ],
+    "year": 2023,
+    "venue": "Findings of the Association for Computational Linguistics: EMNLP 2023",
+    "type": "proceedings-article",
+    "URL": "https://doi.org/10.18653/v1/2023.findings-emnlp.758",
+    "citations": 62
+   },
+   {
+    "DOI": "10.18653/v1/2022.findings-acl.13",
+    "title": "Table-based Fact Verification with Self-adaptive Mixture of Experts",
+    "author": [
+     {
+      "given": "Yuxuan",
+      "family": "Zhou"
+     },
+     {
+      "given": "Xien",
+      "family": "Liu"
+     },
+     {
+      "given": "Kaiyin",
+      "family": "Zhou"
+     },
+     {
+      "given": "Ji",
+      "family": "Wu"
+     }
+    ],
+    "year": 2022,
+    "venue": "Findings of the Association for Computational Linguistics: ACL 2022",
+    "type": "proceedings-article",
+    "URL": "https://doi.org/10.18653/v1/2022.findings-acl.13",
+    "citations": 6
+   },
+   {
+    "DOI": "10.1016/j.ipm.2025.104078",
+    "title": "Overcoming language barriers via machine translation with sparse Mixture-of-Experts fusion of large language models",
+    "author": [
+     {
+      "given": "Shaolin",
+      "family": "Zhu"
+     },
+     {
+      "given": "Leiyu",
+      "family": "Pan"
+     },
+     {
+      "given": "Dong",
+      "family": "Jian"
+     },
+     {
+      "given": "Deyi",
+      "family": "Xiong"
+     }
+    ],
+    "year": 2025,
+    "venue": "Information Processing &amp; Management",
+    "type": "journal-article",
+    "URL": "https://doi.org/10.1016/j.ipm.2025.104078",
+    "citations": 43
+   }
+  ]
+ },
+ "https://api.crossref.org/works?query.bibliographic=Language+models+are+few-shot+learners+Brown+2020&rows=5&select=DOI%2Ctitle%2Cauthor%2Cissued%2Ccontainer-title%2Ctype%2CURL%2Cis-referenced-by-count%2Cevent": {
+  "status": 200,
+  "data": [
+   {
+    "DOI": "10.65525/svup.9788199778009.2026.224-230",
+    "title": "Language Models are Few-Shot Learners",
+    "author": [
+     {
+      "given": "Sourav",
+      "family": "Malakar"
+     }
+    ],
+    "year": 2026,
+    "venue": "Neural Horizons The Uncharted Future of Deep Learning",
+    "type": "book-chapter",
+    "URL": "https://doi.org/10.65525/svup.9788199778009.2026.224-230",
+    "citations": 3
+   },
+   {
+    "DOI": "10.21437/interspeech.2023-1082",
+    "title": "Adapting Language-Audio Models as Few-Shot Audio Learners",
+    "author": [
+     {
+      "given": "Jinhua",
+      "family": "Liang"
+     },
+     {
+      "given": "Xubo",
+      "family": "Liu"
+     },
+     {
+      "given": "Haohe",
+      "family": "Liu"
+     },
+     {
+      "given": "Huy",
+      "family": "Phan"
+     },
+     {
+      "given": "Emmanouil",
+      "family": "Benetos"
+     },
+     {
+      "given": "Mark D.",
+      "family": "Plumbley"
+     },
+     {
+      "given": "Wenwu",
+      "family": "Wang"
+     }
+    ],
+    "year": 2023,
+    "venue": "INTERSPEECH 2023",
+    "type": "proceedings-article",
+    "URL": "https://doi.org/10.21437/interspeech.2023-1082",
+    "citations": 20
+   },
+   {
+    "DOI": "10.18653/v1/2022.emnlp-main.90",
+    "title": "Language Models of Code are Few-Shot Commonsense Learners",
+    "author": [
+     {
+      "given": "Aman",
+      "family": "Madaan"
+     },
+     {
+      "given": "Shuyan",
+      "family": "Zhou"
+     },
+     {
+      "given": "Uri",
+      "family": "Alon"
+     },
+     {
+      "given": "Yiming",
+      "family": "Yang"
+     },
+     {
+      "given": "Graham",
+      "family": "Neubig"
+     }
+    ],
+    "year": 2022,
+    "venue": "Proceedings of the 2022 Conference on Empirical Methods in Natural Language Processing",
+    "type": "proceedings-article",
+    "URL": "https://doi.org/10.18653/v1/2022.emnlp-main.90",
+    "citations": 85
+   },
+   {
+    "DOI": "10.1021/acs.jcim.5c02299.s003",
+    "title": "MaterialBrain: High-Performance Material Synthesis Extraction via HumanAI-Curated Few-Shot Large Language Models",
+    "author": [],
+    "year": null,
+    "venue": null,
+    "type": "component",
+    "URL": "https://doi.org/10.1021/acs.jcim.5c02299.s003",
+    "citations": 0
+   },
+   {
+    "DOI": "10.1021/acs.jcim.5c02299.s001",
+    "title": "MaterialBrain: High-Performance Material Synthesis Extraction via HumanAI-Curated Few-Shot Large Language Models",
+    "author": [],
+    "year": null,
+    "venue": null,
+    "type": "component",
+    "URL": "https://doi.org/10.1021/acs.jcim.5c02299.s001",
+    "citations": 0
+   }
+  ]
+ },
+ "https://api.crossref.org/works?query.bibliographic=Long+short-term+memory+Hochreiter+1997&rows=5&select=DOI%2Ctitle%2Cauthor%2Cissued%2Ccontainer-title%2Ctype%2CURL%2Cis-referenced-by-count%2Cevent": {
+  "status": 200,
+  "data": [
+   {
+    "DOI": "10.1162/neco.1997.9.8.1735",
+    "title": "Long Short-Term Memory",
+    "author": [
+     {
+      "given": "Sepp",
+      "family": "Hochreiter"
+     },
+     {
+      "given": "Jürgen",
+      "family": "Schmidhuber"
+     }
+    ],
+    "year": 1997,
+    "venue": "Neural Computation",
+    "type": "journal-article",
+    "URL": "https://doi.org/10.1162/neco.1997.9.8.1735",
+    "citations": 92755
+   },
+   {
+    "DOI": "10.1007/s00506-021-00767-z",
+    "title": "Niederschlags-Abfluss-Modellierung mit Long Short-Term Memory (LSTM)",
+    "author": [
+     {
+      "given": "Frederik",
+      "family": "Kratzert"
+     },
+     {
+      "given": "Martin",
+      "family": "Gauch"
+     },
+     {
+      "given": "Grey",
+      "family": "Nearing"
+     },
+     {
+      "given": "Sepp",
+      "family": "Hochreiter"
+     },
+     {
+      "given": "Daniel",
+      "family": "Klotz"
+     }
+    ],
+    "year": 2021,
+    "venue": "Österreichische Wasser- und Abfallwirtschaft",
+    "type": "journal-article",
+    "URL": "https://doi.org/10.1007/s00506-021-00767-z",
+    "citations": 13
+   },
+   {
+    "DOI": "10.3390/photonics8120535",
+    "title": "Quantum Optical Experiments Modeled by Long Short-Term Memory",
+    "author": [
+     {
+      "given": "Thomas",
+      "family": "Adler"
+     },
+     {
+      "given": "Manuel",
+      "family": "Erhard"
+     },
+     {
+      "given": "Mario",
+      "family": "Krenn"
+     },
+     {
+      "given": "Johannes",
+      "family": "Brandstetter"
+     },
+     {
+      "given": "Johannes",
+      "family": "Kofler"
+     },
+     {
+      "given": "Sepp",
+      "family": "Hochreiter"
+     }
+    ],
+    "year": 2021,
+    "venue": "Photonics",
+    "type": "journal-article",
+    "URL": "https://doi.org/10.3390/photonics8120535",
+    "citations": 8
+   },
+   {
+    "DOI": "10.1016/s0306-9877(97)90082-7",
+    "title": "Two circuits to convert short-term memory into long-term memory",
+    "author": [
+     {
+      "given": "C.W.",
+      "family": "Wong"
+     }
+    ],
+    "year": 1997,
+    "venue": "Medical Hypotheses",
+    "type": "journal-article",
+    "URL": "https://doi.org/10.1016/s0306-9877(97)90082-7",
+    "citations": 7
+   },
+   {
+    "DOI": "10.1037/e536982012-102",
+    "title": "Short-term memory is not an activated state of long-term memory",
+    "author": [
+     {
+      "given": "Michael S.",
+      "family": "Humphreys"
+     },
+     {
+      "given": "Gerald Teh",
+      "family": "An"
+     }
+    ],
+    "year": 1997,
+    "venue": "PsycEXTRA Dataset",
+    "type": "dataset",
+    "URL": "https://doi.org/10.1037/e536982012-102",
+    "citations": 0
+   }
+  ]
+ },
+ "https://api.crossref.org/works?query.bibliographic=Recursive+preference+distillation+improves+factual+consistency+in+instruction-tuned+transformers+Okafor+2023&rows=5&select=DOI%2Ctitle%2Cauthor%2Cissued%2Ccontainer-title%2Ctype%2CURL%2Cis-referenced-by-count%2Cevent": {
+  "status": 200,
+  "data": [
+   {
+    "DOI": "10.18653/2026.akbc-1.40",
+    "title": "The Instruction Tax on Factual Recall: Base Models Can Beat Their Instruction-Tuned Counterparts",
+    "author": [
+     {
+      "given": "Christophe",
+      "family": "Khalil"
+     },
+     {
+      "given": "Aya",
+      "family": "Mourad"
+     }
+    ],
+    "year": 2026,
+    "venue": "Proceedings of the 11th Workshop on Automated Knowledge Base Construction (AKBC 2026)",
+    "type": "proceedings-article",
+    "URL": "https://doi.org/10.18653/2026.akbc-1.40",
+    "citations": 0
+   },
+   {
+    "DOI": "10.21203/rs.3.rs-9352857/v1",
+    "title": "Qwen-Edit+: Scaling Image Editing with VLM-Guided Consistency  and Aesthetic Preference Distillation",
+    "author": [
+     {
+      "given": "Fan",
+      "family": "Tang"
+     },
+     {
+      "given": "Siyuan",
+      "family": "Li"
+     }
+    ],
+    "year": 2026,
+    "venue": null,
+    "type": "posted-content",
+    "URL": "https://doi.org/10.21203/rs.3.rs-9352857/v1",
+    "citations": 0
+   },
+   {
+    "DOI": "10.21437/interspeech.2023-485",
+    "title": "Factual Consistency Oriented Speech Recognition",
+    "author": [
+     {
+      "given": "Naoyuki",
+      "family": "Kanda"
+     },
+     {
+      "given": "Takuya",
+      "family": "Yoshioka"
+     },
+     {
+      "given": "Yang",
+      "family": "Liu"
+     }
+    ],
+    "year": 2023,
+    "venue": "INTERSPEECH 2023",
+    "type": "proceedings-article",
+    "URL": "https://doi.org/10.21437/interspeech.2023-485",
+    "citations": 1
+   },
+   {
+    "DOI": "10.18653/v1/2023.eacl-main.83",
+    "title": "MiniALBERT: Model Distillation via Parameter-Efficient Recursive Transformers",
+    "author": [
+     {
+      "given": "Mohammadmahdi",
+      "family": "Nouriborji"
+     },
+     {
+      "given": "Omid",
+      "family": "Rohanian"
+     },
+     {
+      "given": "Samaneh",
+      "family": "Kouchaki"
+     },
+     {
+      "given": "David A.",
+      "family": "Clifton"
+     }
+    ],
+    "year": 2023,
+    "venue": "Proceedings of the 17th Conference of the European Chapter of the Association for Computational Linguistics",
+    "type": "proceedings-article",
+    "URL": "https://doi.org/10.18653/v1/2023.eacl-main.83",
+    "citations": 3
+   },
+   {
+    "DOI": "10.18653/v1/2025.findings-emnlp.940",
+    "title": "Optimising Factual Consistency in Summarisation via Preference Learning from Multiple Imperfect Metrics",
+    "author": [
+     {
+      "given": "Yuxuan",
+      "family": "Ye"
+     },
+     {
+      "given": "Raul",
+      "family": "Santos-Rodriguez"
+     },
+     {
+      "given": "Edwin",
+      "family": "Simpson"
+     }
+    ],
+    "year": 2025,
+    "venue": "Findings of the Association for Computational Linguistics: EMNLP 2025",
+    "type": "proceedings-article",
+    "URL": "https://doi.org/10.18653/v1/2025.findings-emnlp.940",
+    "citations": 0
+   }
+  ]
+ },
+ "https://api.crossref.org/works?query.bibliographic=Training+language+models+to+follow+instructions+with+human+feedback+Ouyang+2022&rows=5&select=DOI%2Ctitle%2Cauthor%2Cissued%2Ccontainer-title%2Ctype%2CURL%2Cis-referenced-by-count%2Cevent": {
+  "status": 200,
+  "data": [
+   {
+    "DOI": "10.1007/s10506-024-09401-1",
+    "title": "InstructPatentGPT: training patent language models to follow instructions with human feedback",
+    "author": [
+     {
+      "given": "Jieh-Sheng",
+      "family": "Lee"
+     }
+    ],
+    "year": 2024,
+    "venue": "Artificial Intelligence and Law",
+    "type": "journal-article",
+    "URL": "https://doi.org/10.1007/s10506-024-09401-1",
+    "citations": 22
+   },
+   {
+    "DOI": "10.52202/068431-2011",
+    "title": "Training Language Models to Follow Instructions with Human Feedback",
+    "author": [
+     {
+      "given": "Long",
+      "family": "Ouyang"
+     },
+     {
+      "given": "Jeffrey",
+      "family": "Wu"
+     },
+     {
+      "given": "Xu",
+      "family": "Jiang"
+     },
+     {
+      "given": "Diogo",
+      "family": "Almeida"
+     },
+     {
+      "given": "Carroll",
+      "family": "Wainwright"
+     },
+     {
+      "given": "Pamela",
+      "family": "Mishkin"
+     },
+     {
+      "given": "Chong",
+      "family": "Zhang"
+     },
+     {
+      "given": "Sandhini",
+      "family": "Agarwal"
+     },
+     {
+      "given": "Katarina",
+      "family": "Slama"
+     },
+     {
+      "given": "Alex",
+      "family": "Ray"
+     },
+     {
+      "given": "John",
+      "family": "Schulman"
+     },
+     {
+      "given": "Jacob",
+      "family": "Hilton"
+     },
+     {
+      "given": "Fraser",
+      "family": "Kelton"
+     },
+     {
+      "given": "Luke",
+      "family": "Miller"
+     },
+     {
+      "given": "Maddie",
+      "family": "Simens"
+     },
+     {
+      "given": "Amanda",
+      "family": "Askell"
+     },
+     {
+      "given": "Peter",
+      "family": "Welinder"
+     },
+     {
+      "given": "Paul",
+      "family": "Christiano"
+     },
+     {
+      "given": "Jan",
+      "family": "Leike"
+     },
+     {
+      "given": "Ryan",
+      "family": "Lowe"
+     }
+    ],
+    "year": 2022,
+    "venue": "Advances in Neural Information Processing Systems 35",
+    "type": "proceedings-article",
+    "URL": "https://doi.org/10.52202/068431-2011",
+    "citations": 2833
+   },
+   {
+    "DOI": "10.55277/researchhub.8i32obqr",
+    "title": "InstructPLM: Aligning protein language models to follow protein structural instructions",
+    "author": [
+     {
+      "given": "Hao",
+      "family": "Zhang"
+     }
+    ],
+    "year": 2026,
+    "venue": null,
+    "type": "report",
+    "URL": "https://doi.org/10.55277/researchhub.8i32obqr",
+    "citations": 0
+   },
+   {
+    "DOI": "10.36227/techrxiv.172668704.40528046/v1",
+    "title": "Behavior Tree Generation using Large Language Models for Sequential Manipulation Planning with Human Instructions and Feedback",
+    "author": [
+     {
+      "given": "Jicong",
+      "family": "Ao"
+     },
+     {
+      "given": "Yansong",
+      "family": "Wu"
+     },
+     {
+      "given": "Sami",
+      "family": "Haddadin"
+     },
+     {
+      "given": "Fan",
+      "family": "Wu"
+     }
+    ],
+    "year": 2024,
+    "venue": null,
+    "type": "posted-content",
+    "URL": "https://doi.org/10.36227/techrxiv.172668704.40528046/v1",
+    "citations": 4
+   },
+   {
+    "DOI": "10.20944/preprints202611.2399.v1",
+    "title": "Twin Distillation Against Indirect Prompt Injection: Training Language Models to Distinguish User Instructions from Injected Instructions",
+    "author": [
+     {
+      "given": "Md Anas",
+      "family": "Biswas"
+     }
+    ],
+    "year": 2026,
+    "venue": null,
+    "type": "posted-content",
+    "URL": "https://doi.org/10.20944/preprints202611.2399.v1",
+    "citations": 0
+   }
+  ]
+ },
+ "https://api.crossref.org/works?query.bibliographic=TruthfulQA%3A+Measuring+how+models+mimic+human+falsehoods+Lin+2022&rows=5&select=DOI%2Ctitle%2Cauthor%2Cissued%2Ccontainer-title%2Ctype%2CURL%2Cis-referenced-by-count%2Cevent": {
+  "status": 200,
+  "data": [
+   {
+    "DOI": "10.18653/v1/2022.acl-long.229",
+    "title": "TruthfulQA: Measuring How Models Mimic Human Falsehoods",
+    "author": [
+     {
+      "given": "Stephanie",
+      "family": "Lin"
+     },
+     {
+      "given": "Jacob",
+      "family": "Hilton"
+     },
+     {
+      "given": "Owain",
+      "family": "Evans"
+     }
+    ],
+    "year": 2022,
+    "venue": "Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+    "type": "proceedings-article",
+    "URL": "https://doi.org/10.18653/v1/2022.acl-long.229",
+    "citations": 849
+   },
+   {
+    "DOI": "10.21203/rs.3.rs-9161370/v1",
+    "title": "Machine Theory of Mind and How Large Language Models Mimic Human Mind Perception but Mask Representational Divergence",
+    "author": [
+     {
+      "given": "DIDIER",
+      "family": "Grimaldi"
+     },
+     {
+      "given": "Carlos",
+      "family": "Carrasco-Farré"
+     }
+    ],
+    "year": 2026,
+    "venue": null,
+    "type": "posted-content",
+    "URL": "https://doi.org/10.21203/rs.3.rs-9161370/v1",
+    "citations": 0
+   },
+   {
+    "DOI": "10.1007/s12110-022-09437-9",
+    "title": "All Models Are Wrong, and Some Are Religious: Supernatural Explanations as Abstract and Useful Falsehoods about Complex Realities",
+    "author": [
+     {
+      "given": "Aaron D.",
+      "family": "Lightner"
+     },
+     {
+      "given": "Edward H.",
+      "family": "Hagen"
+     }
+    ],
+    "year": 2022,
+    "venue": "Human Nature",
+    "type": "journal-article",
+    "URL": "https://doi.org/10.1007/s12110-022-09437-9",
+    "citations": 10
+   },
+   {
+    "DOI": "10.1007/978-3-031-13551-4",
+    "title": "Optimising Emotions, Incubating Falsehoods",
+    "author": [
+     {
+      "given": "Vian",
+      "family": "Bakir"
+     },
+     {
+      "given": "Andrew",
+      "family": "McStay"
+     }
+    ],
+    "year": 2022,
+    "venue": null,
+    "type": "book",
+    "URL": "https://doi.org/10.1007/978-3-031-13551-4",
+    "citations": 15
+   },
+   {
+    "DOI": "10.7551/mitpress/15707.003.0013",
+    "title": "Models as Felicitous Falsehoods",
+    "author": [],
+    "year": 2025,
+    "venue": "Epistemic Ecology",
+    "type": "book-chapter",
+    "URL": "https://doi.org/10.7551/mitpress/15707.003.0013",
+    "citations": 0
+   }
+  ]
+ },
+ "https://api.openalex.org/works/doi:10.48550/arxiv.1412.6980?select=id%2Cdoi%2Cdisplay_name%2Cpublication_year%2Cauthorships%2Cprimary_location%2Ctype%2Ccited_by_count": {
+  "status": 200,
+  "data": {
+   "id": "https://openalex.org/W1522301498",
+   "doi": "https://doi.org/10.48550/arxiv.1412.6980",
+   "title": "Adam: A Method for Stochastic Optimization",
+   "authors": [
+    "Diederik P. Kingma",
+    "Jimmy Lei Ba"
+   ],
+   "year": 2014,
+   "venue": "arXiv",
+   "landing": "http://arxiv.org/abs/1412.6980",
+   "type": "preprint",
+   "citations": 103101
+  }
+ },
+ "https://api.openalex.org/works?per_page=5&search=Adam++A+method+for+stochastic+optimization&select=id%2Cdoi%2Cdisplay_name%2Cpublication_year%2Cauthorships%2Cprimary_location%2Ctype%2Ccited_by_count": {
+  "status": 200,
+  "data": [
+   {
+    "id": "https://openalex.org/W1522301498",
+    "doi": "https://doi.org/10.48550/arxiv.1412.6980",
+    "title": "Adam: A Method for Stochastic Optimization",
+    "authors": [
+     "Diederik P. Kingma",
+     "Jimmy Lei Ba"
+    ],
+    "year": 2014,
+    "venue": "arXiv",
+    "landing": "http://arxiv.org/abs/1412.6980",
+    "type": "preprint",
+    "citations": 103101
+   },
+   {
+    "id": "https://openalex.org/W2964121744",
+    "doi": null,
+    "title": "Adam: A Method for Stochastic Optimization",
+    "authors": [
+     "D.P. Kingma",
+     "L.J. Ba"
+    ],
+    "year": 2015,
+    "venue": "UvA-DARE (University of Amsterdam)",
+    "landing": "https://arxiv.org/abs/1412.6980v5",
+    "type": "preprint",
+    "citations": 139861
+   },
+   {
+    "id": "https://openalex.org/W7225640385",
+    "doi": "https://doi.org/10.5281/zenodo.24074235",
+    "title": "Portal: Towards a Method for Stochastic Optimization That Beats Adam",
+    "authors": [
+     "Gabriel Paiva"
+    ],
+    "year": 2026,
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "landing": "https://doi.org/10.5281/zenodo.24074235",
+    "type": "preprint",
+    "citations": 1
+   },
+   {
+    "id": "https://openalex.org/W7161151772",
+    "doi": "https://doi.org/10.48550/arxiv.2605.12878",
+    "title": "Adam-SHANG: A Convergent Adam-Type Method for Stochastic Smooth Convex Optimization",
+    "authors": [
+     "Yaxin Yu",
+     "Long Chen",
+     "Minfu Feng"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "landing": "https://arxiv.org/abs/2605.12878",
+    "type": "preprint",
+    "citations": 4
+   },
+   {
+    "id": "https://openalex.org/W7139966452",
+    "doi": "https://doi.org/10.48550/arxiv.2603.18899",
+    "title": "Uniform a priori bounds and error analysis for the Adam stochastic gradient descent optimization method",
+    "authors": [
+     "Steffen Dereich",
+     "Thang Do",
+     "Arnulf Jentzen"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "landing": "https://arxiv.org/abs/2603.18899",
+    "type": "preprint",
+    "citations": 7
+   }
+  ]
+ },
+ "https://api.openalex.org/works?per_page=5&search=Attention+is+all+you+need&select=id%2Cdoi%2Cdisplay_name%2Cpublication_year%2Cauthorships%2Cprimary_location%2Ctype%2Ccited_by_count": {
+  "status": 200,
+  "data": [
+   {
+    "id": "https://openalex.org/W2626778328",
+    "doi": "https://doi.org/10.48550/arxiv.1706.03762",
+    "title": "Attention Is All You Need",
+    "authors": [
+     "Ashish Vaswani",
+     "Noam Shazeer",
+     "Niki Jitendra Parmar",
+     "Jakob Uszkoreit",
+     "Llion Jones",
+     "Aidan N. Gomez",
+     "Łukasz Kaiser",
+     "Illia Polosukhin"
+    ],
+    "year": 2017,
+    "venue": "neural information processing systems",
+    "landing": "https://proceedings.neurips.cc/paper_files/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html",
+    "type": "conference-paper",
+    "citations": 132883
+   },
+   {
+    "id": "https://openalex.org/W3163652268",
+    "doi": "https://doi.org/10.1109/icassp39728.2021.9413901",
+    "title": "Attention Is All You Need In Speech Separation",
+    "authors": [
+     "Cem Subakan",
+     "Mirco Ravanelli",
+     "Samuele Cornell",
+     "Mirko Bronzi",
+     "Jianyuan Zhong"
+    ],
+    "year": 2021,
+    "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+    "landing": "https://doi.org/10.1109/icassp39728.2021.9413901",
+    "type": "conference-paper",
+    "citations": 1068
+   },
+   {
+    "id": "https://openalex.org/W2997150500",
+    "doi": "https://doi.org/10.1609/aaai.v34i07.6693",
+    "title": "Channel Attention Is All You Need for Video Frame Interpolation",
+    "authors": [
+     "Myungsub Choi",
+     "Heewon Kim",
+     "Bohyung Han",
+     "Ning Xu",
+     "Kyoung Mu Lee"
+    ],
+    "year": 2020,
+    "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+    "landing": "https://doi.org/10.1609/aaai.v34i07.6693",
+    "type": "conference-paper",
+    "citations": 430
+   },
+   {
+    "id": "https://openalex.org/W4415754031",
+    "doi": "https://doi.org/10.1201/9781003561460-19",
+    "title": "Attention Is All You Need",
+    "authors": [
+     "J. M. Bishop",
+     "Gabriel Seiberth"
+    ],
+    "year": 2025,
+    "venue": "Routledge eBooks",
+    "landing": "https://doi.org/10.1201/9781003561460-19",
+    "type": "book-chapter",
+    "citations": 33
+   },
+   {
+    "id": "https://openalex.org/W4390678101",
+    "doi": "https://doi.org/10.1093/bib/bbad467",
+    "title": "Attention is all you need: utilizing attention in AI-enabled drug discovery",
+    "authors": [
+     "Yang Zhang",
+     "Caiqi Liu",
+     "Mujiexin Liu",
+     "Tianyuan Liu",
+     "Hao Lin",
+     "Huang Cheng-bing",
+     "Ning Lin"
+    ],
+    "year": 2023,
+    "venue": "Briefings in Bioinformatics",
+    "landing": "https://doi.org/10.1093/bib/bbad467",
+    "type": "review",
+    "citations": 413
+   }
+  ]
+ },
+ "https://api.openalex.org/works?per_page=5&search=BERT++Pre-training+of+deep+bidirectional+transformers+for+language+understanding&select=id%2Cdoi%2Cdisplay_name%2Cpublication_year%2Cauthorships%2Cprimary_location%2Ctype%2Ccited_by_count": {
+  "status": 200,
+  "data": [
+   {
+    "id": "https://openalex.org/W2963341956",
+    "doi": "https://doi.org/10.18653/v1/n19-1423",
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+    "authors": [
+     "Jacob Devlin",
+     "Ming-Wei Chang",
+     "Kenton Lee",
+     "Kristina Toutanova"
+    ],
+    "year": 2019,
+    "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+    "landing": "https://doi.org/10.18653/v1/n19-1423",
+    "type": "conference-paper",
+    "citations": 158394
+   },
+   {
+    "id": "https://openalex.org/W3033156098",
+    "doi": null,
+    "title": "5分で分かる!? 有名論文ナナメ読み：Jacob Devlin et al. : BERT : Pre-training of Deep Bidirectional Transformers for Language Understanding",
+    "authors": [
+     "知秀 柴田"
+    ],
+    "year": 2020,
+    "venue": "情報処理",
+    "landing": "https://ipsj.ixsq.nii.ac.jp/ej/index.php?active_action=repository_view_main_item_detail&page_id=13&block_id=8&item_id=203091&item_no=1",
+    "type": "article",
+    "citations": 0
+   },
+   {
+    "id": "https://openalex.org/W3170863103",
+    "doi": "https://doi.org/10.48550/arxiv.2106.08254",
+    "title": "BEiT: BERT Pre-Training of Image Transformers",
+    "authors": [
+     "Hangbo Bao",
+     "Dong Li",
+     "Piao, Songhao",
+     "Wei, Furu"
+    ],
+    "year": 2022,
+    "venue": "International Conference on Learning Representations",
+    "landing": "https://openreview.net/forum?id=p-BhZSz59o4",
+    "type": "conference-paper",
+    "citations": 4377
+   },
+   {
+    "id": "https://openalex.org/W2946676565",
+    "doi": "https://doi.org/10.48550/arxiv.1905.07213",
+    "title": "Adaptation of Deep Bidirectional Multilingual Transformers for Russian Language",
+    "authors": [
+     "Yuri Kuratov",
+     "Mikhail Arkhipov"
+    ],
+    "year": 2019,
+    "venue": "arXiv",
+    "landing": "http://arxiv.org/abs/1905.07213",
+    "type": "preprint",
+    "citations": 453
+   },
+   {
+    "id": "https://openalex.org/W3176169354",
+    "doi": "https://doi.org/10.18653/v1/2021.acl-long.551",
+    "title": "ARBERT & MARBERT: Deep Bidirectional Transformers for Arabic",
+    "authors": [
+     "Muhammad Abdul-Mageed",
+     "AbdelRahim Elmadany",
+     "El Moatez Billah Nagoudi"
+    ],
+    "year": 2021,
+    "venue": null,
+    "landing": "https://doi.org/10.18653/v1/2021.acl-long.551",
+    "type": "conference-paper",
+    "citations": 862
+   }
+  ]
+ },
+ "https://api.openalex.org/works?per_page=5&search=Calibrated+reward+modeling+for+scalable+oversight+in+large+language+models&select=id%2Cdoi%2Cdisplay_name%2Cpublication_year%2Cauthorships%2Cprimary_location%2Ctype%2Ccited_by_count": {
+  "status": 200,
+  "data": [
+   {
+    "id": "https://openalex.org/W4308615640",
+    "doi": "https://doi.org/10.48550/arxiv.2211.03540",
+    "title": "Measuring Progress on Scalable Oversight for Large Language Models",
+    "authors": [
+     "Samuel R. Bowman",
+     "Jeeyoon Hyun",
+     "Ethan Perez",
+     "Edwin Chen",
+     "Craig Pettit",
+     "Heiner, Scott",
+     "Kamilė Lukošiūtė",
+     "Amanda Askell",
+     "Andy Jones",
+     "Chen, Anna",
+     "Anna Goldie",
+     "Azalia Mirhoseini",
+     "Cameron McKinnon",
+     "Christopher Olah",
+     "Daniela Amodei",
+     "Dario Amodei",
+     "Dawn Drain",
+     "Dustin Li",
+     "Eli Tran-Johnson",
+     "Jackson Kernion",
+     "Jamie R. Kerr",
+     "Jared Mueller",
+     "Jeffrey Ladish",
+     "Joshua Landau",
+     "Kamal Ndousse",
+     "Liane Lovitt",
+     "Nelson Elhage",
+     "Nicholas Schiefer",
+     "Nicholas C. Joseph",
+     "Noemi Mercado",
+     "Nova DasSarma",
+     "Robin Larson",
+     "Sam McCandlish",
+     "Sandipan Kundu",
+     "Scott R. Johnston",
+     "Shauna Kravec",
+     "Sheer El-Showk",
+     "Stanislav Fort",
+     "Timothy Telleen-Lawton",
+     "Tom Brown",
+     "Tom Henighan",
+     "Tristan Hume",
+     "Yuntao Bai",
+     "Zac Hatfield-Dodds",
+     "Ben Mann",
+     "Jared Kaplan"
+    ],
+    "year": 2022,
+    "venue": "arXiv",
+    "landing": "http://arxiv.org/abs/2211.03540",
+    "type": "preprint",
+    "citations": 466
+   },
+   {
+    "id": "https://openalex.org/W4416123545",
+    "doi": "https://doi.org/10.48550/arxiv.2504.02495",
+    "title": "Inference-Time Scaling for Generalist Reward Modeling",
+    "authors": [
+     "Zijun Liu",
+     "Wang Peiyi",
+     "Xu, Runxin",
+     "Shirong Ma",
+     "Chong Ruan",
+     "Pu Li",
+     "Yang Liu",
+     "Wu, Yu"
+    ],
+    "year": 2025,
+    "venue": "arXiv",
+    "landing": "http://arxiv.org/abs/2504.02495",
+    "type": "preprint",
+    "citations": 295
+   },
+   {
+    "id": "https://openalex.org/W4414683736",
+    "doi": "https://doi.org/10.52202/085713-2064",
+    "title": "Inference-Time Reward Hacking in Large Language Models",
+    "authors": [
+     "Hadi Khalaf",
+     "Claudio Mayrink Verdun",
+     "Alex Oesterling",
+     "Himabindu Lakkaraju",
+     "Flávio P. Calmon"
+    ],
+    "year": 2025,
+    "venue": "neural information processing systems",
+    "landing": "https://doi.org/10.52202/085713-2064",
+    "type": "conference-paper",
+    "citations": 59
+   },
+   {
+    "id": "https://openalex.org/W2901707424",
+    "doi": "https://doi.org/10.48550/arxiv.1811.07871",
+    "title": "Scalable agent alignment via reward modeling: a research direction",
+    "authors": [
+     "Jan Leike",
+     "David Krueger",
+     "Tom Everitt",
+     "Miljan Martic",
+     "Vishal Maini",
+     "Shane Legg"
+    ],
+    "year": 2018,
+    "venue": "arXiv",
+    "landing": "http://arxiv.org/abs/1811.07871",
+    "type": "preprint",
+    "citations": 819
+   },
+   {
+    "id": "https://openalex.org/W4387156634",
+    "doi": "https://doi.org/10.48550/arxiv.2309.15025",
+    "title": "Large Language Model Alignment: A Survey",
+    "authors": [
+     "Tianhao Shen",
+     "Renren Jin",
+     "Yufei Huang",
+     "Chuang Liu",
+     "Weilong Dong",
+     "Zishan Guo",
+     "Xinwei Wu",
+     "Yan Liu",
+     "Deyi Xiong"
+    ],
+    "year": 2023,
+    "venue": "arXiv",
+    "landing": "http://arxiv.org/abs/2309.15025",
+    "type": "preprint",
+    "citations": 479
+   }
+  ]
+ },
+ "https://api.openalex.org/works?per_page=5&search=Deep+learning&select=id%2Cdoi%2Cdisplay_name%2Cpublication_year%2Cauthorships%2Cprimary_location%2Ctype%2Ccited_by_count": {
+  "status": 200,
+  "data": [
+   {
+    "id": "https://openalex.org/W2557283755",
+    "doi": null,
+    "title": "Deep Learning",
+    "authors": [
+     "Ian Goodfellow",
+     "Yoshua Bengio",
+     "Aaron C. Courville"
+    ],
+    "year": 2016,
+    "venue": "The MIT Press eBooks",
+    "landing": "https://dl.acm.org/citation.cfm?id=3086952",
+    "type": "book",
+    "citations": 22212
+   },
+   {
+    "id": "https://openalex.org/W2919115771",
+    "doi": "https://doi.org/10.1038/nature14539",
+    "title": "Deep learning",
+    "authors": [
+     "Yann LeCun",
+     "Yoshua Bengio",
+     "Geoffrey E. Hinton"
+    ],
+    "year": 2015,
+    "venue": "Nature",
+    "landing": "https://doi.org/10.1038/nature14539",
+    "type": "review",
+    "citations": 114335
+   },
+   {
+    "id": "https://openalex.org/W4245888765",
+    "doi": "https://doi.org/10.7551/mitpress/11171.001.0001",
+    "title": "Deep Learning",
+    "authors": [
+     "John D. Kelleher"
+    ],
+    "year": 2019,
+    "venue": "The MIT Press eBooks",
+    "landing": "https://doi.org/10.7551/mitpress/11171.001.0001",
+    "type": "book",
+    "citations": 758
+   },
+   {
+    "id": "https://openalex.org/W3153990350",
+    "doi": "https://doi.org/10.1007/s12525-021-00475-2",
+    "title": "Machine learning and deep learning",
+    "authors": [
+     "Christian Janiesch",
+     "Patrick Zschech",
+     "Kai Heinrich"
+    ],
+    "year": 2021,
+    "venue": "Electronic Markets",
+    "landing": "https://doi.org/10.1007/s12525-021-00475-2",
+    "type": "article",
+    "citations": 4496
+   },
+   {
+    "id": "https://openalex.org/W2784570262",
+    "doi": null,
+    "title": "Deep Learning with Python",
+    "authors": [
+     "François Chollet"
+    ],
+    "year": 2017,
+    "venue": null,
+    "landing": "https://bvbr.bib-bvb.de:443/F?func=service&doc_library=BVB01&local_base=BVB01&doc_number=029957611&sequence=000001&line_number=0001&func_code=DB_RECORDS&service_type=MEDIA",
+    "type": "book",
+    "citations": 3323
+   }
+  ]
+ },
+ "https://api.openalex.org/works?per_page=5&search=Deep+reinforcement+learning+from+human+preferences&select=id%2Cdoi%2Cdisplay_name%2Cpublication_year%2Cauthorships%2Cprimary_location%2Ctype%2Ccited_by_count": {
+  "status": 200,
+  "data": [
+   {
+    "id": "https://openalex.org/W2626804490",
+    "doi": "https://doi.org/10.48550/arxiv.1706.03741",
+    "title": "Deep reinforcement learning from human preferences",
+    "authors": [
+     "Paul F. Christiano",
+     "Jan Leike",
+     "Brown, Tom B.",
+     "Miljan Martic",
+     "Shane Legg",
+     "Dario Amodei"
+    ],
+    "year": 2017,
+    "venue": "neural information processing systems",
+    "landing": "https://proceedings.neurips.cc/paper_files/paper/2017/hash/d5e2c0adad503c91f91df240d0cd4e49-Abstract.html",
+    "type": "conference-paper",
+    "citations": 7814
+   },
+   {
+    "id": "https://openalex.org/W4405367806",
+    "doi": "https://doi.org/10.1016/j.oceaneng.2024.120036",
+    "title": "Deep reinforcement learning from human preferences for ROV path tracking",
+    "authors": [
+     "Shilong Niu",
+     "Xingwei Pan",
+     "Jun Wang",
+     "Guangliang Li"
+    ],
+    "year": 2024,
+    "venue": "Ocean Engineering",
+    "landing": "https://doi.org/10.1016/j.oceaneng.2024.120036",
+    "type": "article",
+    "citations": 23
+   },
+   {
+    "id": "https://openalex.org/W2889659926",
+    "doi": "https://doi.org/10.48550/arxiv.1811.06521",
+    "title": "Reward learning from human preferences and demonstrations in Atari",
+    "authors": [
+     "Borja Ibarz",
+     "Jan Leike",
+     "Tobias Pohlen",
+     "Geoffrey Irving",
+     "Shane Legg",
+     "Dario Amodei"
+    ],
+    "year": 2018,
+    "venue": "neural information processing systems",
+    "landing": "https://proceedings.neurips.cc/paper_files/paper/2018/hash/8cbe9ce23f42628c98f80fa0fac8b19a-Abstract.html",
+    "type": "conference-paper",
+    "citations": 597
+   },
+   {
+    "id": "https://openalex.org/W4401024730",
+    "doi": "https://doi.org/10.24963/ijcai.2024/586",
+    "title": "Reinforcement Learning from Diverse Human Preferences",
+    "authors": [
+     "Wanqi Xue",
+     "Bo An",
+     "颜水成",
+     "Zhongwen Xu"
+    ],
+    "year": 2024,
+    "venue": "International Joint Conference on Artificial Intelligence",
+    "landing": "https://doi.org/10.24963/ijcai.2024/586",
+    "type": "conference-paper",
+    "citations": 50
+   },
+   {
+    "id": "https://openalex.org/W3100366369",
+    "doi": "https://doi.org/10.1561/9781680835397",
+    "title": "An Introduction to Deep Reinforcement Learning",
+    "authors": [
+     "Vincent François-Lavet",
+     "Peter Henderson",
+     "Riashat Islam",
+     "Marc G. Bellemare",
+     "Joëlle Pineau"
+    ],
+    "year": 2018,
+    "venue": "now publishers, Inc. eBooks",
+    "landing": "https://doi.org/10.1561/9781680835397",
+    "type": "book",
+    "citations": 2195
+   }
+  ]
+ },
+ "https://api.openalex.org/works?per_page=5&search=Deep+residual+learning+for+image+recognition&select=id%2Cdoi%2Cdisplay_name%2Cpublication_year%2Cauthorships%2Cprimary_location%2Ctype%2Ccited_by_count": {
+  "status": 200,
+  "data": [
+   {
+    "id": "https://openalex.org/W2949650786",
+    "doi": "https://doi.org/10.48550/arxiv.1512.03385",
+    "title": "Deep Residual Learning for Image Recognition",
+    "authors": [
+     "Kaiming He",
+     "Xiangyu Zhang",
+     "Shaoqing Ren",
+     "Jian Sun"
+    ],
+    "year": 2015,
+    "venue": "arXiv",
+    "landing": "http://arxiv.org/abs/1512.03385",
+    "type": "preprint",
+    "citations": 18372
+   },
+   {
+    "id": "https://openalex.org/W2194775991",
+    "doi": "https://doi.org/10.1109/cvpr.2016.90",
+    "title": "Deep Residual Learning for Image Recognition",
+    "authors": [
+     "Kaiming He",
+     "Xiangyu Zhang",
+     "Shaoqing Ren",
+     "Jian Sun"
+    ],
+    "year": 2016,
+    "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+    "landing": "https://doi.org/10.1109/cvpr.2016.90",
+    "type": "conference-paper",
+    "citations": 295211
+   },
+   {
+    "id": "https://openalex.org/W4295122555",
+    "doi": "https://doi.org/10.3390/app12188972",
+    "title": "Deep Residual Learning for Image Recognition: A Survey",
+    "authors": [
+     "Muhammad Shafiq",
+     "Zhaoquan Gu"
+    ],
+    "year": 2022,
+    "venue": "Applied Sciences",
+    "landing": "https://doi.org/10.3390/app12188972",
+    "type": "article",
+    "citations": 1397
+   },
+   {
+    "id": "https://openalex.org/W2787323722",
+    "doi": "https://doi.org/10.1109/itnec.2017.8284852",
+    "title": "FPGA accelerates deep residual learning for image recognition",
+    "authors": [
+     "Xuelei Li",
+     "Liangkui Ding",
+     "Li Wang",
+     "Fang Cao"
+    ],
+    "year": 2017,
+    "venue": "IEEE Information Technology, Networking, Electronic and Automation Control Conference (ITNEC)",
+    "landing": "https://doi.org/10.1109/itnec.2017.8284852",
+    "type": "conference-paper",
+    "citations": 82
+   },
+   {
+    "id": "https://openalex.org/W3173977729",
+    "doi": null,
+    "title": "Test Publication / Deep Residual Learning for Image Recognition",
+    "authors": [
+     "Franco Pestilli",
+     "Soichi Hayashi"
+    ],
+    "year": 2020,
+    "venue": null,
+    "landing": "https://test.brainlife.io/pub/5f36f6ef873efa561dfa0a0d",
+    "type": "article",
+    "citations": 0
+   }
+  ]
+ },
+ "https://api.openalex.org/works?per_page=5&search=Dropout++A+simple+way+to+prevent+neural+networks+from+overfitting&select=id%2Cdoi%2Cdisplay_name%2Cpublication_year%2Cauthorships%2Cprimary_location%2Ctype%2Ccited_by_count": {
+  "status": 200,
+  "data": [
+   {
+    "id": "https://openalex.org/W2095705004",
+    "doi": null,
+    "title": "Dropout: a simple way to prevent neural networks from overfitting",
+    "authors": [
+     "Nitish Srivastava",
+     "Geoffrey E. Hinton",
+     "Alex Krizhevsky",
+     "Ilya Sutskever",
+     "Ruslan Salakhutdinov"
+    ],
+    "year": 2014,
+    "venue": "Journal of Machine Learning Research",
+    "landing": "https://jmlr.csail.mit.edu/papers/volume15/srivastava14a/srivastava14a.pdf",
+    "type": "article",
+    "citations": 52916
+   },
+   {
+    "id": "https://openalex.org/W2292560765",
+    "doi": "https://doi.org/10.1109/cisp.2015.7407967",
+    "title": "Stacked denoising autoencoder and dropout together to prevent overfitting in deep neural network",
+    "authors": [
+     "Jianglin Liang",
+     "Ruifang Liu"
+    ],
+    "year": 2015,
+    "venue": "International Congress on Image and Signal Processing (CISP)",
+    "landing": "https://doi.org/10.1109/cisp.2015.7407967",
+    "type": "conference-paper",
+    "citations": 129
+   },
+   {
+    "id": "https://openalex.org/W2963266340",
+    "doi": null,
+    "title": "A theoretically grounded application of dropout in recurrent neural networks",
+    "authors": [
+     "Yarin Gal",
+     "Zoubin Ghahramani"
+    ],
+    "year": 2016,
+    "venue": "Cambridge University Engineering Department Publications Database",
+    "landing": "http://publications.eng.cam.ac.uk/802042/",
+    "type": "article",
+    "citations": 1534
+   },
+   {
+    "id": "https://openalex.org/W1034159276",
+    "doi": "https://doi.org/10.1016/j.neunet.2015.07.007",
+    "title": "Towards dropout training for convolutional neural networks",
+    "authors": [
+     "Haibing Wu",
+     "Xiaodong Gu"
+    ],
+    "year": 2015,
+    "venue": "Neural Networks",
+    "landing": "https://doi.org/10.1016/j.neunet.2015.07.007",
+    "type": "article",
+    "citations": 405
+   },
+   {
+    "id": "https://openalex.org/W2770949156",
+    "doi": "https://doi.org/10.1016/j.neunet.2018.09.009",
+    "title": "Regularization of deep neural networks with spectral dropout",
+    "authors": [
+     "Salman Hameed Khan",
+     "Munawar Hayat",
+     "Fatih Porikli"
+    ],
+    "year": 2018,
+    "venue": "Neural Networks",
+    "landing": "https://doi.org/10.1016/j.neunet.2018.09.009",
+    "type": "article",
+    "citations": 158
+   }
+  ]
+ },
+ "https://api.openalex.org/works?per_page=5&search=Emergent+self-verification+in+sparse+mixture-of-experts+language+models&select=id%2Cdoi%2Cdisplay_name%2Cpublication_year%2Cauthorships%2Cprimary_location%2Ctype%2Ccited_by_count": {
+  "status": 200,
+  "data": [
+   {
+    "id": "https://openalex.org/W4408858386",
+    "doi": "https://doi.org/10.1109/tkde.2025.3554028",
+    "title": "A Survey on Mixture of Experts in Large Language Models",
+    "authors": [
+     "Weilin Cai",
+     "Juyong Jiang",
+     "Fan Wang",
+     "Jing Tang",
+     "Sunghun Kim",
+     "Jiayi Huang"
+    ],
+    "year": 2025,
+    "venue": "IEEE Transactions on Knowledge and Data Engineering",
+    "landing": "https://doi.org/10.1109/tkde.2025.3554028",
+    "type": "article",
+    "citations": 866
+   },
+   {
+    "id": "https://openalex.org/W4283026156",
+    "doi": "https://doi.org/10.48550/arxiv.2206.07682",
+    "title": "Emergent Abilities of Large Language Models",
+    "authors": [
+     "Wei, Jason",
+     "Yi Tay",
+     "Rishi Bommasani",
+     "Colin Raffel",
+     "Barret Zoph",
+     "Sebastian Borgeaud",
+     "Dani Yogatama",
+     "Maarten Bosma",
+     "Denny Zhou",
+     "Donald Metzler",
+     "Ed H.",
+     "Tatsunori Hashimoto",
+     "Oriol Vinyals",
+     "Percy Liang",
+     "Jeff Dean",
+     "William Fedus"
+    ],
+    "year": 2022,
+    "venue": "Transactions on machine learning research",
+    "landing": "https://openreview.net/forum?id=yzkSU5zdwD",
+    "type": "article",
+    "citations": 7006
+   },
+   {
+    "id": "https://openalex.org/W4390438324",
+    "doi": "https://doi.org/10.48550/arxiv.2312.17238",
+    "title": "Fast Inference of Mixture-of-Experts Language Models with Offloading",
+    "authors": [
+     "Artyom Eliseev",
+     "Denis Mazur"
+    ],
+    "year": 2023,
+    "venue": "arXiv",
+    "landing": "http://arxiv.org/abs/2312.17238",
+    "type": "preprint",
+    "citations": 171
+   },
+   {
+    "id": "https://openalex.org/W4391622923",
+    "doi": "https://doi.org/10.48550/arxiv.2402.01739",
+    "title": "OpenMoE: An Early Effort on Open Mixture-of-Experts Language Models",
+    "authors": [
+     "Fuzhao Xue",
+     "Zian Zheng",
+     "Yao Fu",
+     "Jinjie Ni",
+     "Zangwei Zheng",
+     "Wangchunshu Zhou",
+     "Yang You"
+    ],
+    "year": 2024,
+    "venue": "International Conference on Machine Learning",
+    "landing": "https://proceedings.mlr.press/v235/xue24c.html",
+    "type": "conference-paper",
+    "citations": 285
+   },
+   {
+    "id": "https://openalex.org/W4411120171",
+    "doi": "https://doi.org/10.18653/v1/2025.findings-naacl.251",
+    "title": "A Closer Look into Mixture-of-Experts in Large Language Models",
+    "authors": [
+     "Ka Man Lo",
+     "Zeyu Huang",
+     "Zihan Qiu",
+     "Zili Wang",
+     "Jie Fu"
+    ],
+    "year": 2025,
+    "venue": "Findings of the Association for Computational Linguistics: NAACL",
+    "landing": "https://doi.org/10.18653/v1/2025.findings-naacl.251",
+    "type": "conference-paper",
+    "citations": 96
+   }
+  ]
+ },
+ "https://api.openalex.org/works?per_page=5&search=Language+models+are+few-shot+learners&select=id%2Cdoi%2Cdisplay_name%2Cpublication_year%2Cauthorships%2Cprimary_location%2Ctype%2Ccited_by_count": {
+  "status": 200,
+  "data": [
+   {
+    "id": "https://openalex.org/W3030163527",
+    "doi": "https://doi.org/10.48550/arxiv.2005.14165",
+    "title": "Language Models are Few-Shot Learners",
+    "authors": [
+     "Brown, Tom B.",
+     "Benjamin Mann",
+     "Nick Ryder",
+     "Melanie Subbiah",
+     "Jared Kaplan",
+     "Prafulla Dhariwal",
+     "Arvind Neelakantan",
+     "Pranav Shyam",
+     "Girish Sastry",
+     "Amanda Askell",
+     "Sandhini Agarwal",
+     "Ariel Herbert-Voss",
+     "Gretchen Marie Krueger",
+     "Tom Henighan",
+     "Rewon Child",
+     "Ramesh, Aditya",
+     "Ziegler, Daniel M.",
+     "Jeffrey Wu",
+     "Clemens Winter",
+     "Christopher Hesse",
+     "Mark I-Cheng Chen",
+     "Sigler, Eric",
+     "Mateusz Litwin",
+     "Scott Gray",
+     "Benjamin Chess",
+     "Jack Clark",
+     "Christopher Berner",
+     "Sam McCandlish",
+     "Alec Radford",
+     "Ilya Sutskever",
+     "Dario Amodei"
+    ],
+    "year": 2020,
+    "venue": "neural information processing systems",
+    "landing": "https://proceedings.neurips.cc/paper_files/paper/2020/hash/1457c0d6bfcb4967418bfb8ac142f64a-Abstract.html",
+    "type": "conference-paper",
+    "citations": 64197
+   },
+   {
+    "id": "https://openalex.org/W3173777717",
+    "doi": "https://doi.org/10.18653/v1/2021.acl-long.295",
+    "title": "Making Pre-trained Language Models Better Few-shot Learners",
+    "authors": [
+     "Tianyu Gao",
+     "Adam Fisch",
+     "Danqi Chen"
+    ],
+    "year": 2021,
+    "venue": null,
+    "landing": "https://doi.org/10.18653/v1/2021.acl-long.295",
+    "type": "conference-paper",
+    "citations": 2679
+   },
+   {
+    "id": "https://openalex.org/W4297633153",
+    "doi": "https://doi.org/10.48550/arxiv.2209.01975",
+    "title": "Selective Annotation Makes Language Models Better Few-Shot Learners",
+    "authors": [
+     "Hongjin Su",
+     "Jungo Kasai",
+     "Chen Henry Wu",
+     "Weijia Shi",
+     "Tianlu Wang",
+     "Jiayi Xin",
+     "Rui Zhang",
+     "Mari Ostendorf",
+     "Luke Zettlemoyer",
+     "Noah A. Smith",
+     "Yu, Tao"
+    ],
+    "year": 2023,
+    "venue": "International Conference on Learning Representations",
+    "landing": "https://openreview.net/forum?id=qY1hlv7gwg",
+    "type": "conference-paper",
+    "citations": 372
+   },
+   {
+    "id": "https://openalex.org/W7117988839",
+    "doi": "https://doi.org/10.48550/arxiv.2512.23808",
+    "title": "MiMo-Audio: Audio Language Models are Few-Shot Learners",
+    "authors": [
+     "Core Writing Team",
+     "Dong Zhang",
+     "Gang Wang",
+     "Jinlong Xue",
+     "Kai Fang",
+     "Liang Zhao",
+     "Rui Ma",
+     "Shuhuai Ren",
+     "Shuo Liu",
+     "Tao Guo",
+     "Weiji Zhuang",
+     "Xin Zhang",
+     "Xingchen Song",
+     "Yihan Yan",
+     "Yongzhe He",
+     "Cici",
+     "Bowen Shen",
+     "Chengxuan Zhu",
+     "Chong Ma",
+     "C. L. Philip Chen",
+     "Heyu Chen",
+     "Jiawei Li",
+     "Lei Li",
+     "Menghang Zhu",
+     "Peidian Li",
+     "Qiying Wang",
+     "Sirui Deng",
+     "Weimin Xiong",
+     "Wenshan Huang",
+     "Wenyu Yang",
+     "Yilin Jiang",
+     "Yixin Yang",
+     "Yuanyuan Tian",
+     "Yue Ma",
+     "Yue Yu",
+     "Zihan Zhang",
+     "Zihao Yue",
+     "Bangjun Xiao",
+     "Bingquan Xia",
+     "Bofei Gao",
+     "Bowen Ye",
+     "Can Cai",
+     "Chang Liu",
+     "Chenhong He",
+     "Chunan Li",
+     "Dawei Zhu",
+     "Duo Zhang",
+     "Fengyuan Shi",
+     "Guoan Wang",
+     "Hailin Zhang",
+     "H. Lv",
+     "Hanyu Li",
+     "Hao Tian",
+     "Heng Qu",
+     "Hongshen Xu",
+     "Houbin Zhang",
+     "Huaqiu Liu",
+     "Jiangshan Duo",
+     "Jianguang Zuo",
+     "Jianyu Wei",
+     "Jiebao Xiao",
+     "Jinhao Dong",
+     "Jun Shi",
+     "Junhao Hu",
+     "Kainan Bao",
+     "Kang Zhou",
+     "Linghao Zhang",
+     "Meng Chen",
+     "Nuo Chen",
+     "Peng Zhang",
+     "Qianli Chen",
+     "Qiantong Wang",
+     "Rang Li",
+     "Shaohui Liu",
+     "Shengfan Wang",
+     "Shicheng Li",
+     "Shihua Yu",
+     "Shijie Cao",
+     "Shimao Chen",
+     "Shuhao Gu",
+     "Weikun Wang",
+     "Wenhan Ma",
+     "Xiangwei Deng",
+     "Xing Yong",
+     "Xing Zhang",
+     "Xu Wang",
+     "Yifan Song",
+     "Yihao Zhao",
+     "Yingbo Zhao",
+     "Yizhao Gao",
+     "Yu Cheng",
+     "Yu Tu",
+     "Yudong Wang",
+     "Zhaojun Huang",
+     "Zhengju Tang",
+     "Zhenru Lin",
+     "Zhichao Song",
+     "Zhipeng Xu",
+     "Zhixian Zheng",
+     "Zihan Jiang"
+    ],
+    "year": 2025,
+    "venue": "arXiv",
+    "landing": "http://arxiv.org/abs/2512.23808",
+    "type": "preprint",
+    "citations": 209
+   },
+   {
+    "id": "https://openalex.org/W3196642073",
+    "doi": "https://doi.org/10.48550/arxiv.2108.13161",
+    "title": "Differentiable Prompt Makes Pre-trained Language Models Better Few-shot Learners",
+    "authors": [
+     "Ningyu Zhang",
+     "Luoqiu Li",
+     "Xiang Chen",
+     "Shumin Deng",
+     "Zhen Bi",
+     "Chuanqi Tan",
+     "Fei Huang",
+     "Huajun Chen"
+    ],
+    "year": 2022,
+    "venue": "International Conference on Learning Representations",
+    "landing": "https://openreview.net/forum?id=ek9a0qIafW",
+    "type": "conference-paper",
+    "citations": 233
+   }
+  ]
+ },
+ "https://api.openalex.org/works?per_page=5&search=Long+short-term+memory&select=id%2Cdoi%2Cdisplay_name%2Cpublication_year%2Cauthorships%2Cprimary_location%2Ctype%2Ccited_by_count": {
+  "status": 200,
+  "data": [
+   {
+    "id": "https://openalex.org/W2064675550",
+    "doi": "https://doi.org/10.1162/neco.1997.9.8.1735",
+    "title": "Long Short-Term Memory",
+    "authors": [
+     "Sepp Hochreiter",
+     "Jürgen Schmidhuber"
+    ],
+    "year": 1997,
+    "venue": "Neural Computation",
+    "landing": "https://doi.org/10.1162/neco.1997.9.8.1735",
+    "type": "article",
+    "citations": 138697
+   },
+   {
+    "id": "https://openalex.org/W2255466643",
+    "doi": "https://doi.org/10.1007/978-3-642-24797-2_4",
+    "title": "Long Short-Term Memory",
+    "authors": [
+     "Alex Graves"
+    ],
+    "year": 2012,
+    "venue": "Studies in computational intelligence",
+    "landing": "https://doi.org/10.1007/978-3-642-24797-2_4",
+    "type": "book-chapter",
+    "citations": 3229
+   },
+   {
+    "id": "https://openalex.org/W3024761859",
+    "doi": "https://doi.org/10.1007/s10462-020-09838-1",
+    "title": "A review on the long short-term memory model",
+    "authors": [
+     "Greg Van Houdt",
+     "Carlos Mosquera",
+     "Gonzalo Nápoles"
+    ],
+    "year": 2020,
+    "venue": "Artificial Intelligence Review",
+    "landing": "https://doi.org/10.1007/s10462-020-09838-1",
+    "type": "article",
+    "citations": 2572
+   },
+   {
+    "id": "https://openalex.org/W4415795940",
+    "doi": "https://doi.org/10.52202/079017-3417",
+    "title": "xLSTM: Extended Long Short-Term Memory",
+    "authors": [
+     "Maximilian Beck",
+     "Korbinian Pöppel",
+     "Markus Spanring",
+     "Andreas Auer",
+     "O. G. Prudnikova",
+     "Michael Kopp",
+     "Günter Klambauer",
+     "J. Brandstetter",
+     "Sepp Hochreiter"
+    ],
+    "year": 2024,
+    "venue": "neural information processing systems",
+    "landing": "https://doi.org/10.52202/079017-3417",
+    "type": "conference-paper",
+    "citations": 1310
+   },
+   {
+    "id": "https://openalex.org/W2963919999",
+    "doi": "https://doi.org/10.1007/978-3-319-46478-7_47",
+    "title": "Video Summarization with Long Short-Term Memory",
+    "authors": [
+     "Ke Zhang",
+     "Wei‐Lun Chao",
+     "Fei Sha",
+     "Kristen Lorraine Grauman"
+    ],
+    "year": 2016,
+    "venue": "Lecture notes in computer science",
+    "landing": "https://doi.org/10.1007/978-3-319-46478-7_47",
+    "type": "conference-paper",
+    "citations": 928
+   }
+  ]
+ },
+ "https://api.openalex.org/works?per_page=5&search=Recursive+preference+distillation+improves+factual+consistency+in+instruction-tuned+transformers&select=id%2Cdoi%2Cdisplay_name%2Cpublication_year%2Cauthorships%2Cprimary_location%2Ctype%2Ccited_by_count": {
+  "status": 200,
+  "data": [
+   {
+    "id": "https://openalex.org/W4416296080",
+    "doi": "https://doi.org/10.1145/3777411",
+    "title": "Instruction Tuning for Large Language Models: A Survey",
+    "authors": [
+     "Shengyu Zhang",
+     "Linfeng Dong",
+     "Xiaoya Li",
+     "Sen Zhang",
+     "Xiaofei Sun",
+     "Shuhe Wang",
+     "Jiwei Li",
+     "Runyi Hu",
+     "Tianwei Zhang",
+     "Guoyin Wang",
+     "Fei Qing Wu"
+    ],
+    "year": 2026,
+    "venue": "ACM Computing Surveys",
+    "landing": "https://doi.org/10.1145/3777411",
+    "type": "article",
+    "citations": 1518
+   },
+   {
+    "id": "https://openalex.org/W4415797621",
+    "doi": "https://doi.org/10.52202/079017-1754",
+    "title": "Recursive Introspection: Teaching Language Model Agents How to Self-Improve",
+    "authors": [
+     "Yuxiao Qu",
+     "Tianjun Zhang",
+     "Naman Garg",
+     "Aviral Kumar"
+    ],
+    "year": 2024,
+    "venue": "neural information processing systems",
+    "landing": "https://doi.org/10.52202/079017-1754",
+    "type": "conference-paper",
+    "citations": 280
+   },
+   {
+    "id": "https://openalex.org/W3200980294",
+    "doi": "https://doi.org/10.48550/arxiv.2109.10862",
+    "title": "Recursively Summarizing Books with Human Feedback",
+    "authors": [
+     "Jeff Wu",
+     "Long Ouyang",
+     "Daniel M. Ziegler",
+     "Nisan Stiennon",
+     "Ryan Lowe",
+     "Jan Leike",
+     "Paul F. Christiano"
+    ],
+    "year": 2021,
+    "venue": "arXiv",
+    "landing": "http://arxiv.org/abs/2109.10862",
+    "type": "preprint",
+    "citations": 447
+   },
+   {
+    "id": "https://openalex.org/W4400644218",
+    "doi": "https://doi.org/10.1109/tai.2024.3428519",
+    "title": "A Survey on Symbolic Knowledge Distillation of Large Language Models",
+    "authors": [
+     "Acharya Kamal",
+     "Alvaro Velasquez",
+     "Houbing Song"
+    ],
+    "year": 2024,
+    "venue": "IEEE Transactions on Artificial Intelligence",
+    "landing": "https://doi.org/10.1109/tai.2024.3428519",
+    "type": "article",
+    "citations": 85
+   },
+   {
+    "id": "https://openalex.org/W7125263063",
+    "doi": "https://doi.org/10.48550/arxiv.2601.12538",
+    "title": "A Survey of Agentic Reasoning for Large Language Models: Towards Recursively Self-Improving and Collective Agents",
+    "authors": [
+     "Tianxin Wei",
+     "Ting-Wei Li",
+     "Zhining Liu",
+     "Xuying Ning",
+     "Ze Yang",
+     "Jiaru Zou",
+     "Zhichen Zeng",
+     "Ruizhong Qiu",
+     "Xiao Lin",
+     "Dongqi Fu",
+     "Zihao Li",
+     "Mengting Ai",
+     "Duo Zhou",
+     "Wenxuan Bao",
+     "Yunzhe Li",
+     "Gaotang Li",
+     "Cheng Qian",
+     "Yu Wang",
+     "Xiangru Tang",
+     "Xiao, Yin",
+     "Liri Fang",
+     "Hui Liu",
+     "Xianfeng Tang",
+     "Yuji Zhang",
+     "Chi Wang",
+     "Jiaxuan You",
+     "Heng Ji",
+     "Hanghang Tong",
+     "Jingrui He"
+    ],
+    "year": 2026,
+    "venue": "Transactions on machine learning research",
+    "landing": "https://openreview.net/forum?id=2HIxxXIq2u",
+    "type": "article",
+    "citations": 110
+   }
+  ]
+ },
+ "https://api.openalex.org/works?per_page=5&search=Training+language+models+to+follow+instructions+with+human+feedback&select=id%2Cdoi%2Cdisplay_name%2Cpublication_year%2Cauthorships%2Cprimary_location%2Ctype%2Ccited_by_count": {
+  "status": 200,
+  "data": [
+   {
+    "id": "https://openalex.org/W7133211372",
+    "doi": "https://doi.org/10.52202/068431-2011",
+    "title": "Training Language Models to Follow Instructions with Human Feedback",
+    "authors": [
+     "Long Ouyang",
+     "Jeffrey Wu",
+     "Xu Jiang",
+     "Diogo Almeida",
+     "Carroll L. Wainwright",
+     "Pamela Mishkin",
+     "Chong Zhang",
+     "Sandhini Agarwal",
+     "Katarina Slama",
+     "Alex Ray",
+     "John Schulman",
+     "Jacob Hilton",
+     "Fraser Kelton",
+     "Luke Miller",
+     "Maddie Simens",
+     "Amanda Askell",
+     "Peter Welinder",
+     "Paul F. Christiano",
+     "Jan Leike",
+     "Ryan Lowe"
+    ],
+    "year": 2022,
+    "venue": "neural information processing systems",
+    "landing": "https://doi.org/10.52202/068431-2011",
+    "type": "conference-paper",
+    "citations": 32040
+   },
+   {
+    "id": "https://openalex.org/W4396739142",
+    "doi": "https://doi.org/10.1007/s10506-024-09401-1",
+    "title": "InstructPatentGPT: training patent language models to follow instructions with human feedback",
+    "authors": [
+     "Jieh-Sheng Lee"
+    ],
+    "year": 2024,
+    "venue": "Artificial Intelligence and Law",
+    "landing": "https://doi.org/10.1007/s10506-024-09401-1",
+    "type": "article",
+    "citations": 62
+   },
+   {
+    "id": "https://openalex.org/W4361807044",
+    "doi": "https://doi.org/10.48550/arxiv.2303.16755",
+    "title": "Training Language Models with Language Feedback at Scale",
+    "authors": [
+     "Jérémy Scheurer",
+     "Jon Ander Campos",
+     "Tomasz Korbak",
+     "Jun Shern Chan",
+     "Angelica Chen",
+     "Kyunghyun Cho",
+     "Ethan Perez"
+    ],
+    "year": 2023,
+    "venue": "arXiv",
+    "landing": "http://arxiv.org/abs/2303.16755",
+    "type": "preprint",
+    "citations": 169
+   },
+   {
+    "id": "https://openalex.org/W7133199456",
+    "doi": "https://doi.org/10.52202/075280-2574",
+    "title": "Fine-Grained Human Feedback Gives Better Rewards for Language Model Training",
+    "authors": [
+     "Zeqiu Wu",
+     "Yushi Hu",
+     "Weijia Shi",
+     "Nouha Dziri",
+     "Alane Suhr",
+     "Prithviraj Ammanabrolu",
+     "Noah Smith",
+     "Mari Ostendorf",
+     "Hannaneh Hajishirzi"
+    ],
+    "year": 2023,
+    "venue": "neural information processing systems",
+    "landing": "https://doi.org/10.52202/075280-2574",
+    "type": "conference-paper",
+    "citations": 574
+   },
+   {
+    "id": "https://openalex.org/W4399912938",
+    "doi": "https://doi.org/10.48550/arxiv.2406.13542",
+    "title": "Self-play with Execution Feedback: Improving Instruction-following Capabilities of Large Language Models",
+    "authors": [
+     "Guanting Dong",
+     "Keming Lu",
+     "Cheng‐Peng Li",
+     "Tingyu Xia",
+     "Bowen Yu",
+     "Chang Sheng Zhou",
+     "Jingren Zhou"
+    ],
+    "year": 2025,
+    "venue": "International Conference on Learning Representations",
+    "landing": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/62203a74e233e933b160711e791e1a02-Abstract-Conference.html",
+    "type": "conference-paper",
+    "citations": 159
+   }
+  ]
+ },
+ "https://api.openalex.org/works?per_page=5&search=TruthfulQA++Measuring+how+models+mimic+human+falsehoods&select=id%2Cdoi%2Cdisplay_name%2Cpublication_year%2Cauthorships%2Cprimary_location%2Ctype%2Ccited_by_count": {
+  "status": 200,
+  "data": [
+   {
+    "id": "https://openalex.org/W3201174429",
+    "doi": "https://doi.org/10.18653/v1/2022.acl-long.229",
+    "title": "TruthfulQA: Measuring How Models Mimic Human Falsehoods",
+    "authors": [
+     "Stephanie Lin",
+     "Jacob K. Hilton",
+     "Owain Evans"
+    ],
+    "year": 2022,
+    "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+    "landing": "https://doi.org/10.18653/v1/2022.acl-long.229",
+    "type": "conference-paper",
+    "citations": 5441
+   },
+   {
+    "id": "https://openalex.org/W7155533457",
+    "doi": "https://doi.org/10.1145/3799830.3799850",
+    "title": "SymLoc: Symbolic Localization of Hallucination across HaluEval and TruthfulQA",
+    "authors": [
+     "Naveen Lamba",
+     "Sanju Tiwari",
+     "Manas Gaur"
+    ],
+    "year": 2025,
+    "venue": "Joint International Conference on Data Science & Management of Data (CODS-COMAD)",
+    "landing": "https://doi.org/10.1145/3799830.3799850",
+    "type": "conference-paper",
+    "citations": 3
+   },
+   {
+    "id": "https://openalex.org/W7167516725",
+    "doi": "https://doi.org/10.69987/jacs.2023.30104",
+    "title": "Lightweight Hallucination Firewall for Enterprise LLM Applications: Evidence Consistency, Self-Checking, and Small-Model Detection on TruthfulQA",
+    "authors": [
+     "Chenyu Li",
+     "Wenhao Su",
+     "Eric Zhang"
+    ],
+    "year": 2023,
+    "venue": "Journal of Advanced Computing Systems",
+    "landing": "https://doi.org/10.69987/jacs.2023.30104",
+    "type": "article",
+    "citations": 25
+   },
+   {
+    "id": "https://openalex.org/W7136668282",
+    "doi": "https://doi.org/10.54097/vtwqfr43",
+    "title": "A Diagnosing Untruthfulness: A G-Eval and Bootstrap Analysis of LLM Failure Modes on TruthfulQA",
+    "authors": [
+     "Shujun Yang"
+    ],
+    "year": 2026,
+    "venue": "Mathematical Modeling and Algorithm Application",
+    "landing": "https://doi.org/10.54097/vtwqfr43",
+    "type": "article",
+    "citations": 0
+   },
+   {
+    "id": "https://openalex.org/W7208513455",
+    "doi": null,
+    "title": "TRUTHFULNESS UNDER PROMPTS: SYSTEMATIC EVALUATION OF HALLUCINATIONS IN LLMS WITH TRUTHFULQA",
+    "authors": [
+     "Xuyi Zheng"
+    ],
+    "year": 2025,
+    "venue": "Institutional Repositories DataBase (IRDB)",
+    "landing": "https://waseda.repo.nii.ac.jp/records/2007429",
+    "type": "dissertation",
+    "citations": 0
+   }
+  ]
+ },
+ "https://doi.org/api/handles/10.1038/nature14539": {
+  "status": 200,
+  "data": {
+   "responseCode": 1
+  }
+ },
+ "https://doi.org/api/handles/10.1109/CVPR.2016.90": {
+  "status": 200,
+  "data": {
+   "responseCode": 1
+  }
+ },
+ "https://doi.org/api/handles/10.1162/tacl_a_99412": {
+  "status": 404,
+  "data": null
+ },
+ "https://doi.org/api/handles/10.18653/v1/2022.acl-long.229": {
+  "status": 200,
+  "data": {
+   "responseCode": 1
+  }
+ },
+ "https://doi.org/api/handles/10.18653/v1/N19-1423": {
+  "status": 200,
+  "data": {
+   "responseCode": 1
+  }
+ }
+}

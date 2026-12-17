@@ -1,0 +1,24 @@
+Evaluating Instruction-Tuned Language Models: Benchmarks, Preferences and Their Limits
+
+Modern language models descend from a short line of architectural ideas. Residual connections made very deep networks trainable (He et al., 2016), recurrent cells with gating carried information across long sequences (Hochreiter & Bengio, 1997), and the Transformer replaced recurrence with attention altogether (Vaswani et al., 2017). Pre-training on unlabeled text then turned these architectures into general-purpose encoders (Devlin et al., 2019) and, at sufficient scale, into few-shot learners (Brown et al., 2020). Broad surveys of the field place these results within the wider deep learning programme (LeCun et al., 2016).
+
+Scale alone does not produce helpful assistants. Learning from human preference comparisons (Christiano et al., 2017) became the basis for instruction following via reinforcement learning from human feedback (Ouyang et al., 2022). Some authors argue that calibrated reward models are the key to scalable oversight (Nakamura & Thompson, 2021), and that preference distillation measurably improves factual consistency (Okafor et al., 2023).
+
+Evaluation is where these claims are tested. TruthfulQA showed that larger models can be less truthful when imitating common misconceptions (Lin et al., 2022). Mixture-of-experts models are reported to verify their own answers without supervision (Whitmore & Patel, 2022), although such findings are rarely replicated. Standard regularisation (Srivastava et al., 2012) and optimisation choices (Kingma & Ba, 2015) still shape how stable these evaluations are across runs.
+
+References
+
+Brown, T. B., Mann, B., Ryder, N., Subbiah, M., Kaplan, J., Dhariwal, P., Neelakantan, A., Shyam, P., Sastry, G., Askell, A., Agarwal, S., Herbert-Voss, A., Krueger, G., Henighan, T., Child, R., Ramesh, A., Ziegler, D. M., Wu, J., Winter, C., ... Amodei, D. (2020). Language models are few-shot learners. Advances in Neural Information Processing Systems, 33, 1877–1901.
+Christiano, P. F., Leike, J., Brown, T., Martic, M., Legg, S., & Amodei, D. (2017). Deep reinforcement learning from human preferences. Advances in Neural Information Processing Systems, 30.
+Devlin, J., Chang, M.-W., Lee, K., & Toutanova, K. (2019). BERT: Pre-training of deep bidirectional transformers for language understanding. In Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics (pp. 4171–4186). https://doi.org/10.18653/v1/N19-1423
+He, K., Zhang, X., Ren, S., & Sun, J. (2016). Deep residual learning for image recognition. In Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (pp. 770–778). https://doi.org/10.1109/CVPR.2016.90
+Hochreiter, S., & Bengio, Y. (1997). Long short-term memory. Neural Computation, 9(8), 1735–1780.
+Kingma, D. P., & Ba, J. (2015). Adam: A method for stochastic optimization. arXiv. https://arxiv.org/abs/1412.6980
+LeCun, Y., Bengio, Y., & Hinton, G. (2016). Deep learning. Nature, 521(7553), 436–444. https://doi.org/10.1038/nature14539
+Lin, S., Hilton, J., & Evans, O. (2022). TruthfulQA: Measuring how models mimic human falsehoods. In Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (pp. 3214–3252). https://doi.org/10.18653/v1/2022.acl-long.229
+Nakamura, K., & Thompson, R. (2021). Calibrated reward modeling for scalable oversight in large language models. Journal of Machine Learning Research, 22(14), 1–38.
+Okafor, B., Alvarez, M., & Chen, L. (2023). Recursive preference distillation improves factual consistency in instruction-tuned transformers. Transactions of the Association for Computational Linguistics, 11, 402–419. https://doi.org/10.1162/tacl_a_99412
+Ouyang, L., Wu, J., Jiang, X., Almeida, D., Wainwright, C. L., Mishkin, P., Zhang, C., Agarwal, S., Slama, K., Ray, A., Schulman, J., Hilton, J., Kelton, F., Miller, L., Simens, M., Askell, A., Welinder, P., Christiano, P., Leike, J., & Lowe, R. (2022). Training language models to follow instructions with human feedback. Advances in Neural Information Processing Systems, 35, 27730–27744.
+Srivastava, N., Hinton, G., Krizhevsky, A., Sutskever, I., & Salakhutdinov, R. (2012). Dropout: A simple way to prevent neural networks from overfitting. Journal of Machine Learning Research, 15(56), 1929–1958.
+Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, Ł., & Polosukhin, I. (2017). Attention is all you need. Advances in Neural Information Processing Systems, 30.
+Whitmore, D., & Patel, A. (2022). Emergent self-verification in sparse mixture-of-experts language models. In Proceedings of the 39th International Conference on Machine Learning (pp. 23114–23129).
