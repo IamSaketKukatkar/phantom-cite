@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phantom Cite: catch fabricated references</title>
+  <meta name="description" content="Verify every reference in a bibliography against Crossref, OpenAlex and doi.org. Find fabricated, mismatched and broken citations.">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    /* Resolve the theme before first paint so there is no flash of the wrong one. */
+    (function () {
+      var pref = "system";
+      try { pref = localStorage.getItem("phantomcite-theme") || "system"; } catch (e) {}
+      var dark = pref === "dark" || (pref !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+      document.documentElement.dataset.theme = dark ? "dark" : "light";
+      document.documentElement.dataset.themePref = pref;
+    })();
+  </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d3fb8'/%3E%3Cpath d='M10 9h7.5a5 5 0 0 1 0 10H14v4h-4z' fill='none' stroke='white' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="brand" href="/" aria-label="Phantom Cite, home">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7"/><path d="M10 9h7.5a5 5 0 0 1 0 10H14v4h-4z"/></svg>
+        <span class="brand__name">Phantom Cite</span>
+      </a>
+      <div class="topbar__right">
+      <nav class="topbar__meta" aria-label="Data sources">
+        <span class="topbar__label">Checks against</span>
+        <a href="https://www.crossref.org/documentation/retrieve-metadata/rest-api/" target="_blank" rel="noopener">Crossref</a>
+        <a href="https://openalex.org" target="_blank" rel="noopener">OpenAlex</a>
+        <a href="https://www.doi.org/the-identifier/resources/factsheets/doi-resolution-documentation" target="_blank" rel="noopener">doi.org</a>
+      </nav>
+        <fieldset class="segmented theme-toggle" aria-label="Colour theme">
+          <legend class="visually-hidden">Colour theme</legend>
+          <input type="radio" name="theme" id="theme-light" value="light">
+          <label for="theme-light" title="Light"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M8 1.5v1.5M8 13v1.5M1.5 8H3M13 8h1.5M3.4 3.4l1 1M11.6 11.6l1 1M3.4 12.6l1-1M11.6 4.4l1-1"/></svg><span class="visually-hidden">Light</span></label>
+          <input type="radio" name="theme" id="theme-dark" value="dark">
+          <label for="theme-dark" title="Dark"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 9.6A5.5 5.5 0 1 1 6.4 2.5a4.5 4.5 0 0 0 7.1 7.1z"/></svg><span class="visually-hidden">Dark</span></label>
+          <input type="radio" name="theme" id="theme-system" value="system" checked>
+          <label for="theme-system" title="Match system"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="2.5" width="12" height="8.5" rx="1.5"/><path d="M5.5 14h5M8 11v3"/></svg><span class="visually-hidden">System</span></label>
+        </fieldset>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <!-- Step 1: input -------------------------------------------------- -->
+    <section id="step-input" class="step" aria-labelledby="hero-title">
+      <div class="hero grid">
+        <div class="hero__copy">
+          <p class="eyebrow">Reference integrity check</p>
+          <h1 id="hero-title">Every citation, checked against the scholarly record.</h1>
+          <p class="lede">AI writing tools invent references that look real. Paste a bibliography or upload a paper, and Phantom Cite looks up each entry, flags what does not exist, and shows exactly which details are wrong.</p>
+        </div>
+        <ol class="hero__steps" aria-label="How it works">
+          <li><span class="hero__num">01</span><div><strong>Extract</strong><p>Finds the reference section and parses APA, MLA, IEEE, Harvard, Vancouver and bare DOIs.</p></div></li>
+          <li><span class="hero__num">02</span><div><strong>Match</strong><p>Searches Crossref and OpenAlex, resolves DOIs, and scores title, author and year agreement.</p></div></li>
+          <li><span class="hero__num">03</span><div><strong>Correct</strong><p>Shows a field-by-field diff and exports the real metadata as an APA bibliography.</p></div></li>
+        </ol>
+      </div>
+
+      <form id="input-form" class="panel" novalidate>
+        <div class="panel__head">
+          <div class="tabs" role="tablist" aria-label="Input method">
+            <button type="button" role="tab" id="tab-paste" aria-selected="true" aria-controls="pane-paste" class="tab">Paste text</button>
+            <button type="button" role="tab" id="tab-upload" aria-selected="false" aria-controls="pane-upload" class="tab" tabindex="-1">Upload file</button>
+          </div>
+          <p id="input-note" class="panel__note" aria-live="polite"></p>
+        </div>
+
+        <div id="pane-paste" role="tabpanel" aria-labelledby="tab-paste" class="pane">
+          <label for="text-input" class="visually-hidden">Reference list or essay text</label>
+          <textarea id="text-input" class="editor" spellcheck="false" placeholder="Paste a reference list, or a whole essay with a References section.
+
+Vaswani, A., Shazeer, N., Parmar, N., ... Polosukhin, I. (2017). Attention is all you need. Advances in Neural Information Processing Systems, 30.
+https://doi.org/10.1109/CVPR.2016.90"></textarea>
+        </div>
+
+        <div id="pane-upload" role="tabpanel" aria-labelledby="tab-upload" class="pane" hidden>
+          <label id="dropzone" class="dropzone" for="file-input">
+            <input id="file-input" type="file" accept=".pdf,.docx,.txt,.md,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/plain" class="visually-hidden">
+            <svg class="dropzone__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4m0 0L8 8m4-4 4 4M5 15v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3"/></svg>
+            <span class="dropzone__title">Drop a PDF, DOCX or TXT file</span>
+            <span class="dropzone__hint">or <span class="link-like">browse your files</span>. Text stays on this server and is only used for lookups.</span>
+          </label>
+        </div>
+
+        <div class="panel__foot">
+          <div class="controls">
+            <fieldset class="segmented" aria-label="Lookup mode">
+              <legend class="visually-hidden">Lookup mode</legend>
+              <input type="radio" name="mode" id="mode-live" value="live" checked>
+              <label for="mode-live">Live lookup</label>
+              <input type="radio" name="mode" id="mode-demo" value="demo">
+              <label for="mode-demo">Offline demo</label>
+            </fieldset>
+            <label class="switch" id="llm-switch">
+              <input type="checkbox" id="llm-toggle" role="switch">
+              <span class="switch__track" aria-hidden="true"><span class="switch__thumb"></span></span>
+              <span class="switch__label">LLM-assisted parsing</span>
+            </label>
+            <span id="llm-hint" class="hint"></span>
+          </div>
+          <div class="actions">
+            <button type="button" id="sample-btn" class="btn btn--secondary">Try the sample essay</button>
+            <button type="submit" id="check-btn" class="btn btn--primary">
+              Check references
+              <kbd class="kbd" aria-hidden="true"><span id="kbd-mod">Ctrl</span> Enter</kbd>
+            </button>
+          </div>
+        </div>
+        <p id="form-error" class="form-error" role="alert" hidden></p>
+      </form>
+    </section>
+
+    <!-- Step 2: results ------------------------------------------------ -->
+    <section id="step-results" class="step" aria-labelledby="results-title" hidden>
+      <div class="results-head">
+        <div>
+          <button type="button" id="back-btn" class="btn btn--ghost btn--sm">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg>
+            New check
+          </button>
+          <h2 id="results-title" tabindex="-1">Results</h2>
+          <p id="results-meta" class="results-meta"></p>
+        </div>
+        <div class="exports" role="group" aria-label="Export">
+          <button type="button" class="btn btn--secondary btn--sm" data-export="apa" disabled>Corrected bibliography</button>
+          <button type="button" class="btn btn--secondary btn--sm" data-export="csv" disabled>CSV</button>
+          <button type="button" class="btn btn--secondary btn--sm" data-export="json" disabled>JSON</button>
+        </div>
+      </div>
+
+      <div class="summary" aria-label="Summary">
+        <div class="summary__score">
+          <span class="summary__label">Integrity score</span>
+          <span class="summary__value"><span id="score-value">--</span><span class="summary__of">/100</span></span>
+          <span class="meter" aria-hidden="true"><span id="score-bar" class="meter__fill"></span></span>
+        </div>
+        <dl class="summary__counts">
+          <div><dt>References</dt><dd id="count-total">0</dd></div>
+          <div><dt><span class="dot dot--verified"></span>Verified</dt><dd id="count-verified">0</dd></div>
+          <div><dt><span class="dot dot--mismatched"></span>Mismatched</dt><dd id="count-mismatched">0</dd></div>
+          <div><dt><span class="dot dot--not_found"></span>Not found</dt><dd id="count-not_found">0</dd></div>
+          <div><dt><span class="dot dot--doi_broken"></span>DOI broken</dt><dd id="count-doi_broken">0</dd></div>
+        </dl>
+      </div>
+
+      <div class="progress" aria-hidden="true"><span id="progress-bar" class="progress__fill"></span></div>
+      <p id="progress-text" class="visually-hidden" aria-live="polite"></p>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="Filter by status" id="filters">
+          <button type="button" class="chip" data-filter="all" aria-pressed="true">All <span class="chip__n" data-n="all">0</span></button>
+          <button type="button" class="chip" data-filter="verified" aria-pressed="false">Verified <span class="chip__n" data-n="verified">0</span></button>
+          <button type="button" class="chip" data-filter="mismatched" aria-pressed="false">Mismatched <span class="chip__n" data-n="mismatched">0</span></button>
+          <button type="button" class="chip" data-filter="not_found" aria-pressed="false">Not found <span class="chip__n" data-n="not_found">0</span></button>
+          <button type="button" class="chip" data-filter="doi_broken" aria-pressed="false">DOI broken <span class="chip__n" data-n="doi_broken">0</span></button>
+        </div>
+        <p id="status-line" class="status-line" aria-live="polite"></p>
+      </div>
+
+      <div class="table">
+        <div class="table__head" aria-hidden="true">
+          <span class="col-num">#</span>
+          <span>Reference</span>
+          <span>Status</span>
+          <span class="col-conf">Confidence</span>
+          <span class="col-toggle"></span>
+        </div>
+        <ol id="rows" class="rows" aria-label="References"></ol>
+        <p id="empty-filter" class="empty" hidden>No references with this status.</p>
+      </div>
+
+      <p class="footnote">Verdicts come only from Crossref, OpenAlex and doi.org records. A "Not found" entry may still exist outside these indexes (books, legal cases, very recent or non-English work); treat it as a prompt to check by hand.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <span>Phantom Cite</span>
+    <span>Metadata from Crossref and OpenAlex (CC0). No account, no tracking.</span>
+  </footer>
+
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
